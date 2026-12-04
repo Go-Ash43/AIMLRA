@@ -1,0 +1,65 @@
+{
+  "description": "Empirical fingertip response over a finite tested domain.",
+  "model": "gain_dead_time",
+  "calibration_speeds": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "validation_speeds": [
+    0.2,
+    0.4
+  ],
+  "control_period": 0.04,
+  "model_eligibility": {
+    "first_order": false,
+    "gain_dead_time": true
+  },
+  "parameters": [
+    {
+      "model": "gain_dead_time",
+      "tau": 0.007643551767310884,
+      "dead_time": 0.0026415762523270474,
+      "gain": 0.9862987232773175,
+      "r2": 0.9857955965265172,
+      "rmse": 0.001272856617623187,
+      "max_abs_error": 0.0032190523401764565,
+      "initial_speed": 0.019249170964758828,
+      "n_samples": 201,
+      "tau_at_bound": false
+    },
+    {
+      "model": "gain_dead_time",
+      "tau": 0.010108043716556506,
+      "dead_time": 0.0012495818653369278,
+      "gain": 0.976134788726701,
+      "r2": 0.9870980362223508,
+      "rmse": 0.00409681706643076,
+      "max_abs_error": 0.00989611372939736,
+      "initial_speed": 0.019249170964758828,
+      "n_samples": 201,
+      "tau_at_bound": false
+    },
+    {
+      "model": "gain_dead_time",
+      "tau": 0.011133000069456498,
+      "dead_time": 0.0025994412345508597,
+      "gain": 0.975007986647844,
+      "r2": 0.9937090207404065,
+      "rmse": 0.00535418757232193,
+      "max_abs_error": 0.03775237401614204,
+      "initial_speed": 0.019249170964758828,
+      "n_samples": 201,
+      "tau_at_bound": false
+    }
+  ],
+  "tau_model_max": 0.013732441304007359,
+  "stop_time_equivalent_max": 0.017650044086719822,
+  "tau": 0.017650044086719822,
+  "tau_eff": 0.05765004408671982,
+  "limitations": [
+    "Free-space rise/stop fit; contact-release validity requires separate validation.",
+    "interpolated gain/dead-time model, not exact rigid-body dynamics",
+    "scalar tau is an empirical allowance over tested positive-x motions"
+  ]
+}

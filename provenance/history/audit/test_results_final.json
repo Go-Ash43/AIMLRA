@@ -1,0 +1,22 @@
+{
+  "extension": {
+    "passed": 66,
+    "failed": 0,
+    "warnings": 14,
+    "seconds": 48.71,
+    "log": "logs/tests_final_extension.log"
+  },
+  "original": {
+    "passed": 40,
+    "failed": 0,
+    "warnings": 14,
+    "seconds": 8.02,
+    "log": "logs/tests_final_original.log"
+  },
+  "interrupted_attempt": {
+    "exit_code": 143,
+    "pytest_failure_report": false,
+    "log": "logs/tests_final_extension_interrupted.log",
+    "completed_retry_passed": true
+  }
+}

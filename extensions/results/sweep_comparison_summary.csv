@@ -1,0 +1,9 @@
+run,family,mu,pairs,physical_identical,outcome_changed,event_transitions,source_digest_matches,extension_digest_matches
+mppi_mu0p060,mppi,0.06,80,0,36,"{""success->timeout"": 2, ""timeout->success"": 34}",True,False
+mppi_mu0p080,mppi,0.08,80,0,63,"{""timeout->success"": 63}",True,False
+mppi_mu0p100,mppi,0.1,80,0,64,"{""success->timeout"": 1, ""timeout->fall"": 1, ""timeout->success"": 62}",True,False
+mppi_mu0p200,mppi,0.2,80,0,54,"{""success->fall"": 2, ""success->timeout"": 2, ""timeout->fall"": 6, ""timeout->link_collision"": 2, ""timeout->success"": 42}",True,False
+ppo_mu0p060,ppo,0.06,240,0,48,"{""fall->timeout"": 9, ""success->timeout"": 7, ""timeout->fall"": 5, ""timeout->success"": 27}",True,False
+ppo_mu0p080,ppo,0.08,240,0,60,"{""fall->success"": 2, ""fall->timeout"": 9, ""success->timeout"": 6, ""timeout->fall"": 1, ""timeout->success"": 42}",True,False
+ppo_mu0p100,ppo,0.1,240,0,77,"{""fall->success"": 2, ""fall->timeout"": 9, ""success->timeout"": 12, ""timeout->fall"": 3, ""timeout->success"": 51}",True,False
+ppo_mu0p200,ppo,0.2,240,0,112,"{""fall->success"": 5, ""fall->timeout"": 6, ""success->fall"": 1, ""success->timeout"": 14, ""timeout->fall"": 15, ""timeout->success"": 71}",True,False

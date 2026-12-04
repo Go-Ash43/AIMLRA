@@ -1,0 +1,40 @@
+{
+  "schema": "edgeslide_ext_freeze_v1",
+  "version_label": "ext_v2_sweep",
+  "utc_time": "2026-12-04T15:09:19+00:00",
+  "hashed_suffixes": [
+    ".py",
+    ".ini",
+    ".md"
+  ],
+  "hashed_directories": [
+    "edgeslide_ext",
+    "tests"
+  ],
+  "files": {
+    "edgeslide_ext/__init__.py": "dce4367807cdbb7346d35e25fecbd5bcfd3fa336ea7b8d565dd6ed0cd2496b47",
+    "edgeslide_ext/_v1path.py": "ca478cda8e7a67e076e5c4043ec3e9f52c0a2eca1c9c52e348397b59a4c82041",
+    "edgeslide_ext/ablation.py": "700e14ff0b13aa21d91091ef7766f531bf8d4afa1948673232bd588d8e3e51eb",
+    "edgeslide_ext/attribution.py": "59aa5f7471c9e7af3a9a220c40799380dbd2a72bc4cb304753cecac89dcc626a",
+    "edgeslide_ext/bound_geometry.py": "9ef40663285d10070704080ddc0bff9fba050a727af4d0a68aaf9782826d52e4",
+    "edgeslide_ext/compare.py": "a721705cac4337f537e3e312faee2fff4b18d935970ca9c52700770839db8c75",
+    "edgeslide_ext/diag_analysis.py": "eeb5b39c18074868c1b3038d6bc512a9c762d2782c3302fec2cb758a95e43336",
+    "edgeslide_ext/diagnostics.py": "eb88794526d70d639795d999827c80cda70c85c31f8ac123a22b2423eb701b36",
+    "edgeslide_ext/figures.py": "34159f495be4f204028d4203055ce8747ad41b80c28154bcbf2e7c8ed90d6b64",
+    "edgeslide_ext/fixed_friction.py": "c00844d4ede50dad38d3beb1e59c2cb5f84d756ac2c6550f09e25411d2b4f201",
+    "edgeslide_ext/freeze.py": "f482e786b01e7e57197f028c0552778a865320e53076f3b616972c8480b61950",
+    "edgeslide_ext/matched.py": "b6ead08d57b68d85e95fd493da486bef5bfeb1f357e8d931471150d0fcefa81d",
+    "edgeslide_ext/timing.py": "f23b70d65a012ca1eb4d6a0f1d5a9091c5ffd765d4040ad3740f6db2920766b4",
+    "pytest.ini": "8fa307d1ef787f3822b949dc90f1b3c405769c4eb97bb2e813b271109d9d8a90",
+    "tests/test_ablation_runner.py": "2338984ba9c7f07b8e1e8680ecfbf09024d8b4334547e8cf7c358b29fe54b100",
+    "tests/test_attribution.py": "e5685b81c3d20f1fe3cafe9b0d14ab36e81fd4df976601d02c1fc68885b61fdd",
+    "tests/test_bound_geometry.py": "c291878417d65504304cda37bf3219825601440a9ae3902584c5e5934ff4ad08",
+    "tests/test_compare.py": "042c0d9d4c818b34e9d930804bfaa89581099248c3dcd02b73a15a9b97cbb599",
+    "tests/test_diagnostics.py": "2d23a8100e0c1851fd935d921dcc2c9937dd205fdc38550359ed8d6209885517",
+    "tests/test_fixed_friction.py": "24f1804472779a84f4c29b03ee979b09cebb74e198dfbccdd409e140b80bec62",
+    "tests/test_matched.py": "769c20d5e90d1bcd7f1fde312013596e127b86ee6b9a6a7848c55cb177c82138",
+    "tests/test_sensitivity.py": "8df8926ca29af9b10217eda832b0f469e10bf021dfd42545c760eedd7d54a3ec",
+    "tests/test_timing.py": "e1335b3e063dad3b06ac9106a4de0b31989317a5261fa78bb7f789d4d0a128a1"
+  },
+  "digest": "c3bac37852417e0068dbc1774ec5618b3065ffd3938e25b388ce4874897a71c5"
+}

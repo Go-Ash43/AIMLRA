@@ -1,0 +1,4 @@
+family,reference,cases,cases_passed,passed,coverage_passed,source
+mppi,baseline,80,80,True,True,runs/analysis/validate_mppi_adaptive.json
+ppo,ppo,240,240,True,True,runs/analysis/validate_ppo_adaptive.json
+ppo,ppo,240,240,True,True,runs/analysis/validate_ppo_B3.json

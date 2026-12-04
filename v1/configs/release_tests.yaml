@@ -1,0 +1,76 @@
+schema_version: 1
+speeds:
+- 0.2
+- 0.3
+- 0.4
+- 0.5
+frictions:
+- 0.1
+- 0.2
+- 0.35
+- 0.5
+ratios:
+- 0.5
+- 1.0
+- 1.5
+- 2.0
+lag_terms:
+- true
+- false
+start:
+- 0.42
+- 0.0
+- 0.0
+mass: 0.8
+cabinet_height: 0.8
+sensor_seed_base: 413000
+controller_seed_base: 513000
+domain_frictions:
+- 0.05
+- 0.1
+- 0.2
+- 0.35
+- 0.5
+- 0.6
+domain_low_mu_speeds:
+- 0.2
+- 0.35
+domain_release_x: 0.54
+com_offsets:
+- - 0
+  - 0
+- - -0.03
+  - -0.03
+- - -0.03
+  - 0.03
+- - 0.03
+  - -0.03
+- - 0.03
+  - 0.03
+- - -0.03
+  - 0
+- - 0.03
+  - 0
+- - 0
+  - -0.03
+- - 0
+  - 0.03
+retreat_speed: 0.2
+retreat_duration: 0.4
+minimum_post_command: 0.5
+rest_speed: 0.001
+rest_hold: 0.05
+release_confirmation_gap: 0.002
+release_confirmation_duration: 0.05
+boundary_half_step: 0.5
+boundary_absolute_tolerance: 0.003
+speed_relative_tolerance: 0.1
+tracking_window: 0.12
+tip_height_tolerance: 0.003
+maximum_spin: 0.5
+maximum_tilt: 0.05
+maximum_z_drop: 0.002
+prediction_absolute_tolerance: 0.01
+prediction_relative_tolerance: 0.2
+identity_tolerance: 1.0e-10
+headroom_ratio_max: 0.8

@@ -1,0 +1,65 @@
+schema_version: 1
+timestep: 0.01
+control_period: 0.04
+integrator: implicitfast
+lag_path: data/calibration/arm_lag.json
+lag_key: tau
+tau_override: null
+pusher_mass: 1000.0
+nominal:
+  mu: 0.35
+  mass: 0.8
+  com_offset:
+  - 0.0
+  - 0.0
+validation:
+  split: val
+  episodes: 20
+  duration: 1.0
+  median_position_error_max: 0.02
+  profiles:
+  - name: steady
+    segments:
+    - - 1.0
+      - 0.1
+      - 0.0
+  - name: brisk
+    segments:
+    - - 1.0
+      - 0.2
+      - 0.0
+  - name: speed_changes
+    segments:
+    - - 0.32
+      - 0.06
+      - 0.0
+    - - 0.64
+      - 0.18
+      - 0.0
+    - - 1.0
+      - 0.1
+      - 0.0
+  - name: stop
+    segments:
+    - - 0.64
+      - 0.18
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+  - name: retreat
+    segments:
+    - - 0.64
+      - 0.16
+      - 0.0
+    - - 1.0
+      - -0.1
+      - 0.0
+  - name: lateral
+    segments:
+    - - 0.48
+      - 0.12
+      - 0.03
+    - - 1.0
+      - 0.12
+      - -0.03

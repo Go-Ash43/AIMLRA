@@ -1,0 +1,2179 @@
+{
+  "family": "ppo",
+  "reference": "ppo",
+  "run": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/ppo_adaptive",
+  "passed": true,
+  "coverage_passed": true,
+  "cases": 240,
+  "cases_passed": 240,
+  "max_steps": null,
+  "timings_compared_for_equality": false,
+  "row_ignored_keys": [
+    "timing keys",
+    "npz_sha256",
+    "policy_bundle",
+    "ablation_variant"
+  ],
+  "per_case": [
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3000",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3001",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3002",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3003",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3004",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3005",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3006",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3007",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3008",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3009",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3010",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3011",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3012",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3013",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3014",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3015",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3016",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3017",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3018",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3019",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3020",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3021",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3022",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3023",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3024",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3025",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3026",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3027",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3028",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3029",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3030",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3031",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3032",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3033",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3034",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3035",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3036",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3037",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3038",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3039",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3040",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3041",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3042",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3043",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3044",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3045",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3046",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3047",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3048",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_id_3049",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4000",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4001",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4002",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4003",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4004",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4005",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4006",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4007",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4008",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4009",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4010",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4011",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4012",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4013",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4014",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4015",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4016",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4017",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4018",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4019",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4020",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4021",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4022",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4023",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4024",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4025",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4026",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4027",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4028",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4029",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3000",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3001",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3002",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3003",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3004",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3005",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3006",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3007",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3008",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3009",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3010",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3011",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3012",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3013",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3014",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3015",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3016",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3017",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3018",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3019",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3020",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3021",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3022",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3023",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3024",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3025",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3026",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3027",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3028",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3029",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3030",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3031",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3032",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3033",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3034",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3035",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3036",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3037",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3038",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3039",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3040",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3041",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3042",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3043",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3044",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3045",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3046",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3047",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3048",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_id_3049",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4000",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4001",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4002",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4003",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4004",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4005",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4006",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4007",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4008",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4009",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4010",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4011",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4012",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4013",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4014",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4015",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4016",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4017",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4018",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4019",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4020",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4021",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4022",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4023",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4024",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4025",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "success",
+      "reference_event": "success"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4026",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4027",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4028",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12101_N3_eval_ood_4029",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3000",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3001",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3002",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3003",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3004",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3005",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3006",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3007",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3008",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3009",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3010",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3011",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3012",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3013",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3014",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3015",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3016",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3017",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3018",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3019",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3020",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3021",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3022",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3023",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3024",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3025",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3026",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3027",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3028",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3029",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3030",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3031",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3032",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3033",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3034",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3035",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3036",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3037",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3038",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3039",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3040",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3041",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3042",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3043",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3044",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3045",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3046",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3047",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3048",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3049",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4000",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4001",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4002",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4003",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4004",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4005",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4006",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4007",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4008",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4009",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4010",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4011",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4012",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4013",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4014",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4015",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4016",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4017",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4018",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4019",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4020",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4021",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4022",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4023",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4024",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4025",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4026",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4027",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4028",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "timeout",
+      "reference_event": "timeout"
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_ood_4029",
+      "passed": true,
+      "row_differences": [],
+      "trajectory_differences": [],
+      "arrays_compared": 59,
+      "event": "fall",
+      "reference_event": "fall"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "window": "W = last 50 control steps (2.0 s) of the episode",
+ "definitions": {
+  "A": "fraction of W with filter_active",
+  "S": "fraction of W with filter_contact_guard False",
+  "G": "mean over filter-active steps in W of (u_rate_limited_x - u_applied_x), 0 if none [m/s]",
+  "P": "mean u_rate_limited_x over W [m/s]"
+ },
+ "timeout_rules_first_match_wins": [
+  [
+   "final_overhang > band_hi",
+   "timeout_beyond_band"
+  ],
+  [
+   "band_lo <= final_overhang <= band_hi",
+   "timeout_in_band_not_held"
+  ],
+  [
+   "A >= 0.5 and G > 0.01",
+   "timeout_short_filter_capped_approach"
+  ],
+  [
+   "S >= 0.5",
+   "timeout_short_separated_no_authority"
+  ],
+  [
+   "P <= 0.01",
+   "timeout_short_proposal_not_advancing"
+  ],
+  [
+   "otherwise",
+   "timeout_short_other"
+  ]
+ ],
+ "secondary_flag": "flag_capped_most_of_episode = frac_capped_short_of_band >= 0.5, where frac_capped_short_of_band = fraction of all steps with filter_active and (u_rate_limited_x - u_applied_x) > 0.01 m/s and overhang_true < band_lo; reported for every episode independently of the primary label",
+ "non_timeout": "label = event (success, fall, link_collision, execution_error, missing)",
+ "interpretation": "Labels describe observed co-occurrence in the recorded trajectory (e.g. 'timeout short of band with filter-capped approach (observed association)'); they are not causal attributions.",
+ "slack_threshold": 1e-06,
+ "progress_ratchet_mm": 1.0,
+ "window_steps": 50
+}

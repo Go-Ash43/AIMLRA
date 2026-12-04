@@ -1,0 +1,27 @@
+fresh-local-main-concurrent(2 MPPI batches x2 workers x4 threads; diagnostics on) run    N2 adaptive           seed=None                       n= 14496 >40ms= 13632 (94.04%) p50=51.31 p95=63.95 p99=79.05 max=308.6 mean=51.55
+fresh-local-main-concurrent(2 MPPI batches x2 workers x4 threads; diagnostics on)/fixed run    N2 fixed005           seed=None                       n= 14496 >40ms= 13811 (95.27%) p50=50.98 p95=63.62 p99=79.05 max=302.5 mean=51.47
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on) run    N3 adaptive           seed=12100                      n= 11219 >40ms=     0 (0.00%) p50=3.21 p95=4.14 p99=10.25 max=24.2 mean=3.27
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on) run    N3 adaptive           seed=12101                      n= 15025 >40ms=     0 (0.00%) p50=3.22 p95=4.11 p99=4.81 max=22.9 mean=3.30
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on) run    N3 adaptive           seed=12102                      n= 15669 >40ms=     0 (0.00%) p50=3.15 p95=3.98 p99=4.21 max=11.3 mean=2.98
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on) run    N3 adaptive           seed=all_seeds_within_source    n= 41913 >40ms=     0 (0.00%) p50=3.19 p95=4.07 p99=4.90 max=24.2 mean=3.17
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on)/fixed run    N3 fixed005           seed=12100                      n= 11219 >40ms=     0 (0.00%) p50=3.01 p95=3.80 p99=9.76 max=23.9 mean=3.15
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on)/fixed run    N3 fixed005           seed=12101                      n= 15025 >40ms=     1 (0.01%) p50=2.90 p95=3.70 p99=4.60 max=94.5 mean=2.84
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on)/fixed run    N3 fixed005           seed=12102                      n= 15669 >40ms=     0 (0.00%) p50=2.93 p95=3.71 p99=3.96 max=13.5 mean=2.79
+fresh-local-main-concurrent(2 PPO batches x7 workers; diagnostics on)/fixed run    N3 fixed005           seed=all_seeds_within_source    n= 41913 >40ms=     1 (0.00%) p50=2.95 p95=3.74 p99=4.53 max=94.5 mean=2.90
+fresh-local-serial(1 worker x4 threads; no diagnostics) run    N2 adaptive           seed=None                       n=  3470 >40ms=    82 (2.36%) p50=27.12 p95=35.00 p99=44.51 max=55.0 mean=27.70
+fresh-local-serial(1 worker x4 threads; no diagnostics)/fixed run    N2 fixed005           seed=None                       n=  3470 >40ms=    53 (1.53%) p50=26.37 p95=32.09 p99=41.56 max=177.8 mean=26.39
+fresh-local-serial(1 worker; no diagnostics) run    N3 adaptive           seed=12100                      n=  2802 >40ms=     0 (0.00%) p50=0.96 p95=1.15 p99=1.63 max=1.7 mean=0.99
+fresh-local-serial(1 worker; no diagnostics) run    N3 adaptive           seed=12101                      n=  3840 >40ms=     0 (0.00%) p50=0.93 p95=1.15 p99=1.61 max=1.7 mean=0.96
+fresh-local-serial(1 worker; no diagnostics) run    N3 adaptive           seed=12102                      n=  3931 >40ms=     0 (0.00%) p50=0.92 p95=1.05 p99=1.58 max=1.8 mean=0.94
+fresh-local-serial(1 worker; no diagnostics) run    N3 adaptive           seed=all_seeds_within_source    n= 10573 >40ms=     0 (0.00%) p50=0.93 p95=1.09 p99=1.61 max=1.8 mean=0.96
+fresh-local-serial(1 worker; no diagnostics)/fixed run    N3 fixed005           seed=12100                      n=  2802 >40ms=     0 (0.00%) p50=0.90 p95=1.12 p99=1.53 max=2.3 mean=0.93
+fresh-local-serial(1 worker; no diagnostics)/fixed run    N3 fixed005           seed=12101                      n=  3840 >40ms=     0 (0.00%) p50=0.88 p95=1.03 p99=1.50 max=1.9 mean=0.90
+fresh-local-serial(1 worker; no diagnostics)/fixed run    N3 fixed005           seed=12102                      n=  3931 >40ms=     0 (0.00%) p50=0.87 p95=1.03 p99=1.49 max=1.6 mean=0.89
+fresh-local-serial(1 worker; no diagnostics)/fixed run    N3 fixed005           seed=all_seeds_within_source    n= 10573 >40ms=     0 (0.00%) p50=0.88 p95=1.05 p99=1.51 max=2.3 mean=0.91
+archived-reference           main   N2 archived_original  seed=None                       n= 14496 >40ms= 13860 (95.61%) p50=51.70 p95=64.70 p99=79.89 max=105.4 mean=52.05
+archived-reference           sweep  N2 archived_original  seed=None                       n= 18022 >40ms= 17377 (96.42%) p50=52.92 p95=66.68 p99=79.40 max=104.9 mean=53.29
+archived-reference           main   N3 archived_original  seed=12100                      n= 11219 >40ms=     0 (0.00%) p50=1.26 p95=1.45 p99=1.77 max=3.4 mean=1.28
+archived-reference           main   N3 archived_original  seed=12101                      n= 15025 >40ms=     0 (0.00%) p50=1.29 p95=1.42 p99=1.52 max=2.9 mean=1.30
+archived-reference           main   N3 archived_original  seed=12102                      n= 15669 >40ms=     0 (0.00%) p50=1.28 p95=1.43 p99=1.67 max=10.4 mean=1.30
+archived-reference           main   N3 archived_original  seed=all_seeds_within_source    n= 41913 >40ms=     0 (0.00%) p50=1.28 p95=1.43 p99=1.64 max=10.4 mean=1.30
+claim check: {'claim': 'archived main N2: ~95.6% of controls > 40 ms', 'claimed_fraction': 0.956, 'computed_fraction': 0.9561258278145696, 'controls': 14496, 'controls_over_budget': 13860, 'consistent_to_0.1pct': True}

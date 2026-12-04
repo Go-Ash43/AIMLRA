@@ -1,0 +1,14 @@
+approach_speed: 0.15
+approach_gain: 8.0
+approach_gap: 0.002
+alignment_tolerance: 0.006
+cruise_speed: 0.5
+deceleration_distance: 0.041666666666666664
+minimum_push_speed: 0.02
+lateral_gain: 2.0
+maximum_lateral_speed: 0.05
+validation:
+  high_mu_min: 0.35
+  low_mu_max: 0.2
+  high_success_fraction_strictly_above: 0.5
+  minimum_low_mu_falls: 1

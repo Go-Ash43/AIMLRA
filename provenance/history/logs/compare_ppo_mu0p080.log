@@ -1,0 +1,1 @@
+{"cases_paired": 240, "all_physical_identical": false, "all_rows_identical": false, "cases_physical_identical": 0, "cases_event_changed": 60, "event_transitions": {"fall->success": 2, "fall->timeout": 9, "success->timeout": 6, "timeout->fall": 1, "timeout->success": 42}}

@@ -1,0 +1,422 @@
+...EEEEEEE.EEE....EE.............................EEEEEEEE.EE.E.EEE       [100%]
+==================================== ERRORS ====================================
+_____ ERROR at setup of test_refuses_existing_output_and_mismatched_freeze _____
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+________ ERROR at setup of test_execution_failures_stay_in_denominators ________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+____ ERROR at setup of test_tiny_end_to_end_both_variants[mppi-selection0] _____
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+_____ ERROR at setup of test_tiny_end_to_end_both_variants[ppo-selection1] _____
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+______________ ERROR at setup of test_fixedmu_argument_validation ______________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+___________ ERROR at setup of test_tiny_fixedmu_run[mppi-selection0] ___________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+___________ ERROR at setup of test_tiny_fixedmu_run[ppo-selection1] ____________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+__________ ERROR at setup of test_changed_pairs_and_overlapping_flags __________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+____ ERROR at setup of test_attribution_rejects_different_declared_cohorts _____
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+__________ ERROR at setup of test_cli_emits_complete_pair_denominator __________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+______________ ERROR at setup of test_compare_variants_synthetic _______________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+_____________ ERROR at setup of test_validate_reference_row_logic ______________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+__________ ERROR at setup of test_matching_key_includes_training_seed __________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+___ ERROR at setup of test_missing_and_execution_error_stay_in_denominators ____
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+_______ ERROR at setup of test_manifest_required_not_inferred_from_rows ________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+______ ERROR at setup of test_gained_lost_prevented_introduced_arithmetic ______
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+________ ERROR at setup of test_identical_variants_show_explicit_zeros _________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+_________ ERROR at setup of test_ppo_seeds_not_treated_as_independent __________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+____________________ ERROR at setup of test_cli_end_to_end _____________________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+______________ ERROR at setup of test_figures_render_from_tables _______________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+_ ERROR at setup of test_sensitivity_keeps_errors_missing_and_policies_separate _
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+___________ ERROR at setup of test_mu_from_protocol_and_oracle_label ___________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+___________ ERROR at setup of test_budget_assertion_on_other_period ____________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+_______ ERROR at setup of test_compute_is_plan_filter_qp_excluding_core ________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+__________________ ERROR at setup of test_sources_not_pooled ___________________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+___________ ERROR at setup of test_cli_writes_interpretation_limits ____________
+
+self = PosixPath('/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension')
+mode = 448, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [Errno 2] No such file or directory: '/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/complete_project/cache/pytest/extension'
+
+../../../AIMLRA/es_v_env/lib/python3.11/pathlib.py:1116: FileNotFoundError
+=============================== warnings summary ===============================
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:64
+  /home/shure/datasets/AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85
+  /home/shure/datasets/AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89
+  /home/shure/datasets/AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+../../../AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_mathtext.py:45
+  /home/shure/datasets/AIMLRA/es_v_env/lib/python3.11/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR ../publishable/tests/test_ablation_runner.py::test_refuses_existing_output_and_mismatched_freeze
+ERROR ../publishable/tests/test_ablation_runner.py::test_execution_failures_stay_in_denominators
+ERROR ../publishable/tests/test_ablation_runner.py::test_tiny_end_to_end_both_variants[mppi-selection0]
+ERROR ../publishable/tests/test_ablation_runner.py::test_tiny_end_to_end_both_variants[ppo-selection1]
+ERROR ../publishable/tests/test_ablation_runner.py::test_fixedmu_argument_validation
+ERROR ../publishable/tests/test_ablation_runner.py::test_tiny_fixedmu_run[mppi-selection0]
+ERROR ../publishable/tests/test_ablation_runner.py::test_tiny_fixedmu_run[ppo-selection1]
+ERROR ../publishable/tests/test_attribution.py::test_changed_pairs_and_overlapping_flags
+ERROR ../publishable/tests/test_attribution.py::test_attribution_rejects_different_declared_cohorts
+ERROR ../publishable/tests/test_attribution.py::test_cli_emits_complete_pair_denominator
+ERROR ../publishable/tests/test_compare.py::test_compare_variants_synthetic
+ERROR ../publishable/tests/test_compare.py::test_validate_reference_row_logic
+ERROR ../publishable/tests/test_matched.py::test_matching_key_includes_training_seed
+ERROR ../publishable/tests/test_matched.py::test_missing_and_execution_error_stay_in_denominators
+ERROR ../publishable/tests/test_matched.py::test_manifest_required_not_inferred_from_rows
+ERROR ../publishable/tests/test_matched.py::test_gained_lost_prevented_introduced_arithmetic
+ERROR ../publishable/tests/test_matched.py::test_identical_variants_show_explicit_zeros
+ERROR ../publishable/tests/test_matched.py::test_ppo_seeds_not_treated_as_independent
+ERROR ../publishable/tests/test_matched.py::test_cli_end_to_end - FileNotFoun...
+ERROR ../publishable/tests/test_matched.py::test_figures_render_from_tables
+ERROR ../publishable/tests/test_sensitivity.py::test_sensitivity_keeps_errors_missing_and_policies_separate
+ERROR ../publishable/tests/test_sensitivity.py::test_mu_from_protocol_and_oracle_label
+ERROR ../publishable/tests/test_timing.py::test_budget_assertion_on_other_period
+ERROR ../publishable/tests/test_timing.py::test_compute_is_plan_filter_qp_excluding_core
+ERROR ../publishable/tests/test_timing.py::test_sources_not_pooled - FileNotF...
+ERROR ../publishable/tests/test_timing.py::test_cli_writes_interpretation_limits
+40 passed, 14 warnings, 26 errors in 10.44s

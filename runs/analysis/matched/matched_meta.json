@@ -1,0 +1,201 @@
+{
+ "matching_key": [
+  "family",
+  "split",
+  "seed",
+  "training_seed"
+ ],
+ "direction": "a -> b; gained/lost/prevented/introduced are changes from a to b",
+ "denominator_rule": "every declared case counted; absent rows are 'missing', errors 'execution_error'",
+ "placement_error": "mean |final overhang - target| in mm over all recorded endpoints (incl. failures); count disclosed in placement_error_cases_*",
+ "exposure_rule": "per 1,000 controls = 1000 * summed events / summed control steps",
+ "ppo_pooling": "descriptive pooled over 3 dependent policies on shared scenes (k = number of training seeds present); no CI/test/bootstrap",
+ "interpretation_limits": "Paired descriptive counts on a fixed, predeclared scene cohort. Changes between variants are observed associations under this cohort and simulator; no confidence intervals, significance tests or bootstrap are computed. PPO training seeds are evaluated on the same scenes, so per-seed rows are the primary unit and pooled PPO rows are descriptive only.",
+ "comparisons": [
+  {
+   "comparison": "adaptive->fixed005",
+   "family": "mppi",
+   "a": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/mppi_adaptive",
+    "protocol_sha256": "b38a1a718110fbd0ee27c335e760aca44a4e5678b659b47a98f398df97ad1ea1",
+    "summary_sha256": "5f703f0318341792edf86049d352a1da21018604b86a6d5b5c22fab546877aeb",
+    "variant": "adaptive",
+    "family": "mppi",
+    "declared": 80,
+    "rows_found": 80,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "b": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/mppi_fixed005",
+    "protocol_sha256": "86496d5e1a37dac84c9f5ad379377d77fe970a02f03217c183c8f434c48c3f32",
+    "summary_sha256": "a10e68f299f44db68f261520d0cd50f4332b5475933d666bd808af6031453f1f",
+    "variant": "fixed005",
+    "family": "mppi",
+    "declared": 80,
+    "rows_found": 80,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "a_label": "adaptive",
+   "b_label": "fixed005"
+  },
+  {
+   "comparison": "archived_reference->adaptive",
+   "family": "mppi",
+   "a": {
+    "kind": "archived_reference",
+    "reference": "baseline",
+    "family": "mppi",
+    "declared": 80,
+    "rows_found": 80
+   },
+   "b": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/mppi_adaptive",
+    "protocol_sha256": "b38a1a718110fbd0ee27c335e760aca44a4e5678b659b47a98f398df97ad1ea1",
+    "summary_sha256": "5f703f0318341792edf86049d352a1da21018604b86a6d5b5c22fab546877aeb",
+    "variant": "adaptive",
+    "family": "mppi",
+    "declared": 80,
+    "rows_found": 80,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "a_label": "archived_reference",
+   "b_label": "adaptive"
+  },
+  {
+   "comparison": "archived_reference->fixed005",
+   "family": "mppi",
+   "a": {
+    "kind": "archived_reference",
+    "reference": "baseline",
+    "family": "mppi",
+    "declared": 80,
+    "rows_found": 80
+   },
+   "b": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/mppi_fixed005",
+    "protocol_sha256": "86496d5e1a37dac84c9f5ad379377d77fe970a02f03217c183c8f434c48c3f32",
+    "summary_sha256": "a10e68f299f44db68f261520d0cd50f4332b5475933d666bd808af6031453f1f",
+    "variant": "fixed005",
+    "family": "mppi",
+    "declared": 80,
+    "rows_found": 80,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "a_label": "archived_reference",
+   "b_label": "fixed005"
+  },
+  {
+   "comparison": "adaptive->fixed005",
+   "family": "ppo",
+   "a": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/ppo_adaptive",
+    "protocol_sha256": "aa5a4bdeeba6808edbe6d4505962d956c826189fb91c5f1b541dc6c3d134420d",
+    "summary_sha256": "08fd6ec754c975294cef50025a3ba6a2356882e487f0891b19c8188a674c6636",
+    "variant": "adaptive",
+    "family": "ppo",
+    "declared": 240,
+    "rows_found": 240,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "b": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/ppo_fixed005",
+    "protocol_sha256": "50e70ba4f58f20f1dee0a801f9972d3ed49cc724e71c0c52479e3848fc205853",
+    "summary_sha256": "0f25407002721338a18c86a6f16b174fffaf49e2b1e8e7c66db24680b52384bd",
+    "variant": "fixed005",
+    "family": "ppo",
+    "declared": 240,
+    "rows_found": 240,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "a_label": "adaptive",
+   "b_label": "fixed005"
+  },
+  {
+   "comparison": "archived_reference->adaptive",
+   "family": "ppo",
+   "a": {
+    "kind": "archived_reference",
+    "reference": "ppo",
+    "family": "ppo",
+    "declared": 240,
+    "rows_found": 240
+   },
+   "b": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/ppo_adaptive",
+    "protocol_sha256": "aa5a4bdeeba6808edbe6d4505962d956c826189fb91c5f1b541dc6c3d134420d",
+    "summary_sha256": "08fd6ec754c975294cef50025a3ba6a2356882e487f0891b19c8188a674c6636",
+    "variant": "adaptive",
+    "family": "ppo",
+    "declared": 240,
+    "rows_found": 240,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "a_label": "archived_reference",
+   "b_label": "adaptive"
+  },
+  {
+   "comparison": "archived_reference->fixed005",
+   "family": "ppo",
+   "a": {
+    "kind": "archived_reference",
+    "reference": "ppo",
+    "family": "ppo",
+    "declared": 240,
+    "rows_found": 240
+   },
+   "b": {
+    "kind": "run",
+    "path": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/ppo_fixed005",
+    "protocol_sha256": "50e70ba4f58f20f1dee0a801f9972d3ed49cc724e71c0c52479e3848fc205853",
+    "summary_sha256": "0f25407002721338a18c86a6f16b174fffaf49e2b1e8e7c66db24680b52384bd",
+    "variant": "fixed005",
+    "family": "ppo",
+    "declared": 240,
+    "rows_found": 240,
+    "rows_outside_manifest": [],
+    "excluded_non_main_declared_cases": [],
+    "duplicate_rows": [],
+    "coverage_passed": true,
+    "max_steps_override": null
+   },
+   "a_label": "archived_reference",
+   "b_label": "fixed005"
+  }
+ ],
+ "warnings": []
+}

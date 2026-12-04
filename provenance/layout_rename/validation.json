@@ -1,0 +1,20 @@
+{
+  "old_directory": "publishable/",
+  "new_directory": "extensions/",
+  "test_results": [
+    {
+      "passed": 66,
+      "warnings": 14,
+      "seconds": 52.19
+    },
+    {
+      "passed": 40,
+      "warnings": 14,
+      "seconds": 9.54
+    }
+  ],
+  "unchanged_extension_code_and_tests": true,
+  "unchanged_v1": true,
+  "historical_experiment_records_unchanged": true,
+  "current_source_freeze": "runs/freeze/ext_v4_extensions_layout.json"
+}

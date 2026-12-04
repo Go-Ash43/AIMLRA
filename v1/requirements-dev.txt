@@ -1,0 +1,4 @@
+-r requirements-training.txt
+iniconfig==2.3.1
+pluggy==1.7.0
+pytest==8.3.5

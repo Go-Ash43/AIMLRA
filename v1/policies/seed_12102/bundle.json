@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "backend": "sb3",
+  "origin": "imported_v1_checkpoint",
+  "untrained": false,
+  "num_timesteps": 2000384,
+  "policy_seed": 12102,
+  "history_length": 0,
+  "observation_size": 25,
+  "action_scale": 0.5,
+  "observation_spec_sha256": "801831b6cc8f9807feb33f7d56e7e403cb33fa3124f7409961e9d4c6ecb00ee4",
+  "history_config_sha256": "c3cdf9391d2e280bfe3fe2f44f82daefc19c48c6fc75fa97d01aa2b76b3c48a1",
+  "environment_sha256": "a6a19213f306efb2fc58272ffb9468b6097792a31d66c37fc6e64b7b69d144b4",
+  "checkpoint": {
+    "file": "policy.zip",
+    "sha256": "1959b50db1399cd3bc1ed7ecf5e26d0a490ebb5a2f1d35916d9e094afe504748"
+  },
+  "normalization": {
+    "file": "vecnormalize.pkl",
+    "sha256": "8b6cde7ca973017b40294e3080476dd04e647addc80e5c214aa89d9b4f2b8030"
+  },
+  "reference_checkpoint": {
+    "source_run": "run_003",
+    "final_pair": {
+      "prefix": "final",
+      "timesteps": 2000384,
+      "policy_sha256": "1959b50db1399cd3bc1ed7ecf5e26d0a490ebb5a2f1d35916d9e094afe504748",
+      "normalization_sha256": "8b6cde7ca973017b40294e3080476dd04e647addc80e5c214aa89d9b4f2b8030"
+    },
+    "source_summary_sha256": "c1a5eada25d13f4a54a87583784da3ec3a384afe3861c33d5e3dbbc78d73e75c",
+    "ancestry": [
+      {
+        "run": "run_003",
+        "protocol_sha256": "96cdd3c28e24f97f47c716b8238fa92e46dbdc9fc7060a1e0c067ab109f624a1",
+        "runtime_reset_repair": false,
+        "reset_contract_changed_on_resume": false
+      }
+    ],
+    "mixed_training_runtime": false
+  }
+}

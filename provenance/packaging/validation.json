@@ -1,0 +1,25 @@
+{
+  "extension_tests": {
+    "passed": 66,
+    "warnings": 14,
+    "seconds": 58.48
+  },
+  "original_focused_tests": {
+    "passed": 40,
+    "warnings": 14,
+    "seconds": 10.23
+  },
+  "failed_tests": 0,
+  "initial_setup_errors": "26 pytest fixture setup errors due to missing cache/pytest parent; portable helper corrected; complete rerun passes",
+  "source_copy_v1_files": 227,
+  "source_copy_extension_files": 53,
+  "analysis": {
+    "imports": "bundled v1 and extension only",
+    "matched_aggregate_rows_exact": 45,
+    "sensitivity_rows_exact": 75,
+    "source_freeze_matches": true,
+    "modal_used": false
+  },
+  "original_read_only_tree_preserved": true,
+  "modal_used": false
+}

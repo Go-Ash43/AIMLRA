@@ -1,0 +1,64 @@
+check=takeover time=2026-12-04T20:36:18+05:30
+files_before=227 files_now=227
+file_hashes: DIFFERENT
+0a1,3
+> e38059797d824d57a822ca285e940baac4839da0c46be07fbc22564c76702044  ./.gitignore
+> a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9  ./assets/franka_emika_panda/LICENSE
+> 6e0bf75201c2b9773f3f2288f25907e55c1da5ec330d8c48548c1d1240f4201d  ./assets/franka_emika_panda/NOTICE
+2a6
+> 94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed  ./assets/franka_emika_panda/assets/hand.stl
+8c12
+< 94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed  ./assets/franka_emika_panda/assets/hand.stl
+---
+> dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa  ./assets/franka_emika_panda/assets/link0.stl
+9a14
+> 57673d2ee2a9db2e10c8986ae57c56a7c39c012b60fd26d7d8549553b664a5ed  ./assets/franka_emika_panda/assets/link0_1.obj
+12d16
+< 57673d2ee2a9db2e10c8986ae57c56a7c39c012b60fd26d7d8549553b664a5ed  ./assets/franka_emika_panda/assets/link0_1.obj
+20d23
+< dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa  ./assets/franka_emika_panda/assets/link0.stl
+24a28
+> 0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1  ./assets/franka_emika_panda/assets/link3.stl
+29c33
+< 0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1  ./assets/franka_emika_panda/assets/link3.stl
+---
+> 0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d  ./assets/franka_emika_panda/assets/link4.stl
+34d37
+< 0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d  ./assets/franka_emika_panda/assets/link4.stl
+40a44
+> 20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77  ./assets/franka_emika_panda/assets/link6.stl
+41a46
+> 45f7ca77695198b6d86ec2417ad4e42e6275044f0f96266699ee8e1057757ac1  ./assets/franka_emika_panda/assets/link6_1.obj
+49d53
+< 45f7ca77695198b6d86ec2417ad4e42e6275044f0f96266699ee8e1057757ac1  ./assets/franka_emika_panda/assets/link6_1.obj
+58c62
+< 20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77  ./assets/franka_emika_panda/assets/link6.stl
+---
+> 92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c  ./assets/franka_emika_panda/assets/link7.stl
+67,69d70
+< 92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c  ./assets/franka_emika_panda/assets/link7.stl
+< a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9  ./assets/franka_emika_panda/LICENSE
+< 6e0bf75201c2b9773f3f2288f25907e55c1da5ec330d8c48548c1d1240f4201d  ./assets/franka_emika_panda/NOTICE
+84d84
+< eec370c1fb17ab59206b1f970223600722cc48a3a4277789fa26e8ce671fd824  ./configs/ppo_smoke_bounded.yaml
+85a86
+> eec370c1fb17ab59206b1f970223600722cc48a3a4277789fa26e8ce671fd824  ./configs/ppo_smoke_bounded.yaml
+119a121
+> 0d18e2f0a883ea1f78ee9ec955c4f039234325852217f51c4732dd00addd97d5  ./env/__init__.py
+130d131
+< 0d18e2f0a883ea1f78ee9ec955c4f039234325852217f51c4732dd00addd97d5  ./env/__init__.py
+146d146
+< e38059797d824d57a822ca285e940baac4839da0c46be07fbc22564c76702044  ./.gitignore
+171a172,173
+> b0bef2277c82772bbfaf74ec9bb636cf85f49df9639eaf1e6a635f62d42fa65a  ./reproduce/__init__.py
+dirs_links: IDENTICAL
+git_status: IDENTICAL
+repo_root_listing:
+.git
+.gitignore
+.python-version
+.vscode
+LICENSE
+pytest.ini
+v1
+v2

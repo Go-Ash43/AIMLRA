@@ -1,0 +1,14 @@
+{
+  "full_repo_files": 2887,
+  "changed_files": [],
+  "added_files": [],
+  "removed_files": [],
+  "full_repo_comparison_period": "takeover to final; original v1 separately checked against pre-work 227-file audit",
+  "no_publishable_pycache": true,
+  "selected_artifact_hashes_passed": 28,
+  "publication_files": 29,
+  "fresh_episode_runs": 2320,
+  "execution_errors": 0,
+  "missing_trajectories": 0,
+  "modal_jobs_started": 0
+}

@@ -1,0 +1,177 @@
+{
+  "note": "Selected files are copied from this publication staging directory; no raw trajectories or logs are included.",
+  "path_rule": "workspace paths relativized; original raw provenance remains in runs/analysis",
+  "selected": [
+    {
+      "file": "ablation_matched.csv",
+      "source": "runs/analysis/matched/matched_aggregate.csv",
+      "selection": "all family/split, policy and descriptive pooled rows",
+      "sha256": "e754cb72e3cd797052f509b5a210fb16b32f940dc94fe0ccb15e20649d11cfe1"
+    },
+    {
+      "file": "estimator_rejections.csv",
+      "source": "runs/analysis/diagnostics/rejection_summary.csv",
+      "selection": "all diagnostic summary rows; pooled marked descriptive",
+      "sha256": "2271db49672fb486999f438ff519987f39d2b74c5b6482f3d1705965b859ec33"
+    },
+    {
+      "file": "timeout_progress.csv",
+      "source": "runs/analysis/diagnostics/progress_summary.csv",
+      "selection": "all outcome/progress summary rows; pooled marked descriptive",
+      "sha256": "f12ce2f3588411a378b522100f5ed4233de0ccfe0dc076d87e8a441deb2a0a64"
+    },
+    {
+      "file": "diagnostic_label_rules.json",
+      "source": "runs/analysis/diagnostics/label_rules.json",
+      "selection": "deterministic labels, not causal mechanisms",
+      "sha256": "907f31f9b5d6e9cbb1a5785fe48a9f99b3ceeeb047b393789fb82e6e4832ff72"
+    },
+    {
+      "file": "diagnostic_plot_selection.json",
+      "source": "runs/analysis/diagnostics/plots/selection.json",
+      "selection": "predeclared representative-trace selection rule",
+      "sha256": "07d0646fccf0251751d3b81ea2dd8b5d43dba2b26d6f1299e714fc1c6bdee924"
+    },
+    {
+      "file": "bound_thresholds.csv",
+      "source": "runs/analysis/bound_geometry/threshold.csv",
+      "selection": "all declared mu/yaw grid rows",
+      "sha256": "83c9d27f13125186b78af146fba85d4dd8a5ccf122ba535f0b45f5709e9b5d2c"
+    },
+    {
+      "file": "bound_endpoint_summary.json",
+      "source": "runs/analysis/bound_geometry/endpoint_summary.json",
+      "selection": "all adaptive endpoint groups",
+      "sha256": "c8df59bde8e1d0cac392a7f9f784ccc2dd3d6de29f2fac02f3194bb59b294ee3"
+    },
+    {
+      "file": "sensitivity.csv",
+      "source": "runs/analysis/sensitivity/sensitivity.csv",
+      "selection": "all declared settings plus adaptive, fixed005, separate archived Oracle",
+      "sha256": "4e333a52f61b7b63b8acb8b80ad543104136c6c21d475deb9c8889ff324d3807"
+    },
+    {
+      "file": "timing.csv",
+      "source": "runs/analysis/timing/timing_table.csv",
+      "selection": "all sources separately; workspace source paths made relative",
+      "sha256": "a55bd07d64cb5c4aea103bfcdcf01956f0407efab0be374b3a581c6577ad7b44"
+    },
+    {
+      "file": "b3_vs_n3_matched.csv",
+      "source": "runs/analysis/b3_vs_n3/matched_aggregate.csv",
+      "selection": "all matched policy/split rows; pooled descriptive",
+      "sha256": "399e211139873affd6dfcb51ea6fc42d1cc57079358ec466a8ef652d8c0d3f16"
+    },
+    {
+      "file": "fall_attribution_summary.csv",
+      "source": "runs/analysis/attribution/attribution_summary.csv",
+      "selection": "every policy and split plus descriptive ID+OOD totals",
+      "sha256": "942f9a47154e7319f11a7191bb6dce0d739a46f0dc4f9a75f9076ecc8a6c9fc4"
+    },
+    {
+      "file": "outcome_transition_evidence.csv",
+      "source": "runs/analysis/attribution/attribution_cases.csv",
+      "selection": "all changed outcomes, including overlapping fall/success flags",
+      "sha256": "bbd81a046348842439e5ae1289040224ba52d1a1fc1a21ec4d15547376bb9841"
+    },
+    {
+      "file": "b3_vs_n3_all_pairs.csv",
+      "source": "runs/analysis/attribution/attribution_all_pairs.csv",
+      "selection": "all 240 declared pairs, unchanged outcomes retained",
+      "sha256": "f8b801374e43c0c88fa49e75ca4807b0ff5d323eed366c786604468fafe98bdc"
+    },
+    {
+      "file": "exposure_matched.png",
+      "source": "runs/analysis/figures/exposure_matched.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "ed8c4f83e89497e310854dc88a51cacaedc87b4871a4c66a1bc4d8befbd5c122"
+    },
+    {
+      "file": "outcome_matched.png",
+      "source": "runs/analysis/figures/outcome_matched.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "08c216a6615c000dca6cff980e482e24fa53f2b71c244e8363ba516e2f5fb2d9"
+    },
+    {
+      "file": "timing_ecdf.png",
+      "source": "runs/analysis/figures/timing_ecdf.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "33d97513d1fda78baa00714968f4a3b655c58f47a7f05ad7d37b8064e5ee780d"
+    },
+    {
+      "file": "sensitivity.png",
+      "source": "runs/analysis/figures_sensitivity/sensitivity.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "39154a2cfb172546c1d0bf34c4c47e364c8c9d9120e93e91cd372c0f25cad493"
+    },
+    {
+      "file": "fall_introduced_seed_12100.png",
+      "source": "runs/analysis/attribution/fall_introduced_seed_12100.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "2ad405bfd7ebdd856438fdc4270a41801485ef1ac24fb360e1411f5d6f026b99"
+    },
+    {
+      "file": "fall_introduced_seed_12102.png",
+      "source": "runs/analysis/attribution/fall_introduced_seed_12102.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "85d7862602d4c0d16ed6558a6c4b4bc4dc952a8d29c6547393097f7a10ad31bb"
+    },
+    {
+      "file": "segment_eligible_durations.png",
+      "source": "runs/analysis/diagnostics/plots/segment_eligible_durations.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "407de0e8a6eac639f35e9c37d709ca9855a06c4279c506febfe4accb6e6807d8"
+    },
+    {
+      "file": "timeseries_mppi_eval_id.png",
+      "source": "runs/analysis/diagnostics/plots/timeseries_mppi_eval_id.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "4bef0314aa0cccc437f6fb2819ff89f63dfea6aef180a6e4e55543a5b886a551"
+    },
+    {
+      "file": "timeseries_mppi_eval_ood.png",
+      "source": "runs/analysis/diagnostics/plots/timeseries_mppi_eval_ood.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "9d947f10944f4280e93cbc7530f385aeedc9b173c1d1da06fd713447b63896a1"
+    },
+    {
+      "file": "timeseries_ppo_eval_id.png",
+      "source": "runs/analysis/diagnostics/plots/timeseries_ppo_eval_id.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "41582a79def19be2bcbf6788aeb7034853805dcd96516a6c6c4fe165db555e6e"
+    },
+    {
+      "file": "timeseries_ppo_eval_ood.png",
+      "source": "runs/analysis/diagnostics/plots/timeseries_ppo_eval_ood.png",
+      "selection": "all figures from the documented deterministic selection rules",
+      "sha256": "59e4f988b63e00d54da38551fa02f25f16292a60eb41d4e66d10085065c5d0c5"
+    },
+    {
+      "file": "coverage.csv",
+      "source": "runs/analysis/publication/coverage.csv",
+      "selection": "complete publication summary of declared runs",
+      "sha256": "8816f74c54b402187ee16744ad511ee2487684987b4125b60a7c471dc1704503"
+    },
+    {
+      "file": "sweep_comparison_summary.csv",
+      "source": "runs/analysis/publication/sweep_comparison_summary.csv",
+      "selection": "complete publication summary of declared runs",
+      "sha256": "550d3bcb8dc2caa520790902c11aea58a200399dfb3079d8d43cab0f56c51a11"
+    },
+    {
+      "file": "sweep_first_divergence.csv",
+      "source": "runs/analysis/publication/sweep_first_divergence.csv",
+      "selection": "complete publication summary of declared runs",
+      "sha256": "439b7d7c7bdcede7e431a7a08180f940466f0f871cf1e9a6367ec69ef59fd7fa"
+    },
+    {
+      "file": "reference_validation.csv",
+      "source": "runs/analysis/publication/reference_validation.csv",
+      "selection": "complete publication summary of declared runs",
+      "sha256": "d359ad072ea5a44337ad5b59036a47c0ca130957fab71d4bdc22eadb25e04a0d"
+    }
+  ],
+  "declared_run_episodes": 2320,
+  "execution_errors": 0,
+  "missing_trajectories": 0
+}

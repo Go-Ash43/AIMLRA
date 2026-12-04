@@ -1,0 +1,12 @@
+B3->N3                                   ppo seed 12100 ID                          n= 50 S 47/26 F 0/1 T 3/23 E 0/0 M 0/0 gained 1 lost 22 prev 0 intro 1
+B3->N3                                   ppo seed 12100 OOD                         n= 30 S 5/16 F 4/0 T 21/14 E 0/0 M 0/0 gained 12 lost 1 prev 4 intro 0
+B3->N3                                   ppo seed 12100 ID+OOD descriptive total    n= 80 S 52/42 F 4/1 T 24/37 E 0/0 M 0/0 gained 13 lost 23 prev 4 intro 1
+B3->N3                                   ppo seed 12101 ID                          n= 50 S 25/8 F 0/0 T 25/42 E 0/0 M 0/0 gained 2 lost 19 prev 0 intro 0
+B3->N3                                   ppo seed 12101 OOD                         n= 30 S 8/4 F 6/0 T 16/26 E 0/0 M 0/0 gained 2 lost 6 prev 6 intro 0
+B3->N3                                   ppo seed 12101 ID+OOD descriptive total    n= 80 S 33/12 F 6/0 T 41/68 E 0/0 M 0/0 gained 4 lost 25 prev 6 intro 0
+B3->N3                                   ppo seed 12102 ID                          n= 50 S 37/0 F 0/7 T 13/43 E 0/0 M 0/0 gained 0 lost 37 prev 0 intro 7
+B3->N3                                   ppo seed 12102 OOD                         n= 30 S 12/0 F 10/3 T 8/27 E 0/0 M 0/0 gained 0 lost 12 prev 9 intro 2
+B3->N3                                   ppo seed 12102 ID+OOD descriptive total    n= 80 S 49/0 F 10/10 T 21/70 E 0/0 M 0/0 gained 0 lost 49 prev 9 intro 9
+B3->N3                                   ppo pooled ID                              n=150 S 109/34 F 0/8 T 41/108 E 0/0 M 0/0 gained 3 lost 78 prev 0 intro 8
+B3->N3                                   ppo pooled OOD                             n= 90 S 25/20 F 20/3 T 45/67 E 0/0 M 0/0 gained 14 lost 19 prev 19 intro 2
+B3->N3                                   ppo pooled ID+OOD descriptive total        n=240 S 134/54 F 20/11 T 86/175 E 0/0 M 0/0 gained 17 lost 97 prev 19 intro 10

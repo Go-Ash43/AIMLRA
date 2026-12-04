@@ -1,0 +1,4 @@
+length: 16
+order: oldest_first_interleaved
+padding: repeat_initial_observation_zero_action
+action_alignment: previous_requested

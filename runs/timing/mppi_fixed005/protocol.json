@@ -1,0 +1,2877 @@
+{
+  "utc_time": "2026-12-04T14:56:15+00:00",
+  "command": [
+    "/home/shure/datasets/AIMLRA/es_v_env/bin/python",
+    "-m",
+    "edgeslide_ext.ablation",
+    "--family",
+    "mppi",
+    "--variant",
+    "fixed005",
+    "--seeds",
+    "3000",
+    "3001",
+    "3002",
+    "3003",
+    "3004",
+    "3005",
+    "3006",
+    "3007",
+    "3008",
+    "3009",
+    "4000",
+    "4001",
+    "4002",
+    "4003",
+    "4004",
+    "4005",
+    "4006",
+    "4007",
+    "4008",
+    "4009",
+    "--workers",
+    "1",
+    "--freeze",
+    "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/freeze/ext_v1_main.json",
+    "--label",
+    "timing_serial",
+    "--output",
+    "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/timing/mppi_fixed005"
+  ],
+  "env_config_sha256": "5bcd3ddf4356796f9c20a81851df9df88581673133c1c5d331b10cdfb5d53603",
+  "env_config": {
+    "paths": {
+      "panda_xml": "assets/franka_emika_panda/panda.xml",
+      "menagerie_commit": "370c43965323c0944b433b202aac5058b5f907a9"
+    },
+    "sim": {
+      "timestep": 0.002,
+      "frame_skip": 20,
+      "integrator": "implicitfast",
+      "cone": "elliptic"
+    },
+    "counter": {
+      "x_min": -0.2,
+      "x_max": 0.8,
+      "y_half": 0.4,
+      "thickness": 0.05,
+      "floor_drop": 0.9,
+      "rgba": [
+        0.75,
+        0.72,
+        0.68,
+        1.0
+      ]
+    },
+    "slab": {
+      "half_size": [
+        0.09,
+        0.06,
+        0.0125
+      ],
+      "mass": 0.8,
+      "start_xy": [
+        0.5,
+        0.0
+      ],
+      "start_yaw": 0.0,
+      "rgba": [
+        0.2,
+        0.45,
+        0.8,
+        1.0
+      ]
+    },
+    "cabinet": {
+      "heights": [
+        0.66,
+        0.72,
+        0.8
+      ],
+      "default_height": 0.72,
+      "wall_x": -0.2,
+      "front_x": 0.1,
+      "thickness": 0.3,
+      "y_half": 0.4,
+      "rgba": [
+        0.55,
+        0.4,
+        0.3,
+        0.6
+      ]
+    },
+    "fingers": {
+      "distal_box": {
+        "half_size": [
+          0.0105,
+          0.0055,
+          0.009
+        ],
+        "pos": [
+          0.0,
+          0.0055,
+          0.045
+        ]
+      },
+      "proximal_box": {
+        "half_size": [
+          0.0105,
+          0.01,
+          0.0105
+        ],
+        "pos": [
+          0.0,
+          0.01,
+          0.0255
+        ]
+      },
+      "slab_friction": 0.5,
+      "rgba": [
+        0.9,
+        0.3,
+        0.3,
+        0.5
+      ]
+    },
+    "contact": {
+      "slab_counter_friction": 0.35,
+      "torsional_friction": 0.005,
+      "rolling_friction": 0.0001,
+      "condim": 3
+    },
+    "params": {
+      "compile_ipos_offset": 0.001,
+      "limits": {
+        "mu": [
+          0.05,
+          1.0
+        ],
+        "mass": [
+          0.3,
+          1.5
+        ],
+        "com_offset_abs": 0.03
+      },
+      "mu_eff_map": "data/calibration/mu_eff_map.json"
+    },
+    "self_collision": {
+      "bit": 1,
+      "extra_excludes": [
+        [
+          "left_finger",
+          "right_finger"
+        ]
+      ],
+      "real_collision_visual_dist": 0.005,
+      "exclusion_sweep_step": 0.02
+    },
+    "tip": {
+      "height": 0.015,
+      "hand_yaw": 0.0
+    },
+    "gripper": {
+      "ctrl_closed": 0.0,
+      "lock_fingers": true,
+      "max_drift": 0.0005
+    },
+    "init": {
+      "tip_gap": 0.01,
+      "settle_time": 1.0,
+      "q_posture": [
+        0.0,
+        0.35,
+        0.0,
+        -2.7,
+        0.0,
+        3.05,
+        0.785
+      ],
+      "ik": {
+        "damping": 0.01,
+        "tol_pos": 0.0001,
+        "tol_rot": 0.001,
+        "max_iters": 1000,
+        "polish_iters": 50,
+        "min_limit_margin": 0.15,
+        "max_step": 0.1,
+        "rot_weight": 0.5,
+        "posture_gain": 0.05,
+        "limit_margin": 0.01
+      }
+    },
+    "arm_qp": {
+      "w_xy": 1.0,
+      "w_z": 10.0,
+      "k_z": 10.0,
+      "w_rot": 1.0,
+      "k_rot": 10.0,
+      "w_post": 0.001,
+      "k_post": 1.0,
+      "reg": 0.0001,
+      "w_slack_obj": "1.0e3",
+      "w_slack_arm": "1.0e6",
+      "alpha": 5.0,
+      "cabinet_margin": 0.02,
+      "cabinet_activation": 0.3,
+      "joint_margin": 0.02,
+      "joint_vel_max": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.4,
+        2.4,
+        2.4
+      ],
+      "gravity_feedforward": true,
+      "velocity_feedforward": 0.8,
+      "fallback_damping": 0.05,
+      "solver_constraint_tol": 1e-07,
+      "spheres": [
+        {
+          "body": "link3",
+          "pos": [
+            0.0,
+            0.0,
+            -0.12
+          ],
+          "radius": 0.08
+        },
+        {
+          "body": "link3",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.08
+        },
+        {
+          "body": "link4",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.08
+        },
+        {
+          "body": "link4",
+          "pos": [
+            -0.04,
+            0.06,
+            0.0
+          ],
+          "radius": 0.08
+        },
+        {
+          "body": "link5",
+          "pos": [
+            0.0,
+            0.0,
+            -0.26
+          ],
+          "radius": 0.08
+        },
+        {
+          "body": "link5",
+          "pos": [
+            0.0,
+            0.0,
+            -0.13
+          ],
+          "radius": 0.07
+        },
+        {
+          "body": "link5",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.07
+        },
+        {
+          "body": "link6",
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.07
+        },
+        {
+          "body": "link6",
+          "pos": [
+            0.088,
+            0.0,
+            0.0
+          ],
+          "radius": 0.07
+        },
+        {
+          "body": "link7",
+          "pos": [
+            0.0,
+            0.0,
+            0.05
+          ],
+          "radius": 0.06
+        },
+        {
+          "body": "hand",
+          "pos": [
+            0.0,
+            0.0,
+            0.03
+          ],
+          "radius": 0.08
+        }
+      ]
+    },
+    "controller_checks": {
+      "speeds": [
+        0.1,
+        0.3,
+        0.5
+      ],
+      "step_duration": 0.4,
+      "track_speed": 0.3,
+      "track_error_max": 0.01,
+      "push_height_tol": 0.003,
+      "qp_ms_max": 1.0,
+      "lag_r2_min": 0.95,
+      "validation_speeds": [
+        0.2,
+        0.4
+      ],
+      "stop_duration": 0.2,
+      "push_durations": [
+        1.0,
+        1.0,
+        0.6
+      ],
+      "settle_time": 0.5,
+      "geometry_distmax": 0.5,
+      "validation_r2_min": 0.95,
+      "lag_fit": {
+        "min_samples": 10,
+        "min_variance": 1e-12,
+        "tau_bounds": [
+          0.0001,
+          0.3
+        ],
+        "gain_bounds": [
+          0.5,
+          1.5
+        ],
+        "delay_max": 0.12,
+        "tau_initial": [
+          0.005,
+          0.02,
+          0.1
+        ],
+        "delay_initial": [
+          0.0,
+          0.008,
+          0.04
+        ],
+        "optimizer_tolerance": 1e-10
+      },
+      "free_start_xy": [
+        0.3,
+        0.25
+      ],
+      "cabinet_drive_speed": 0.3,
+      "cabinet_drive_duration": 2.5
+    },
+    "safety_checks": {
+      "distmax": 0.05,
+      "near_miss": 0.001
+    },
+    "safety": {
+      "delta": 0.005,
+      "arm_lag_path": "data/calibration/arm_lag.json",
+      "perception_delay": 0.02,
+      "g": 9.81,
+      "fall_height_drop": 0.03,
+      "fall_com_past_edge": 0.005
+    },
+    "perception": {
+      "update_every_physics_step": true,
+      "contact_method": "robot_motion_delayed",
+      "contact_calibration": "data/calibration/contact_detector_deceleration.json",
+      "pose_std": [
+        0.003,
+        0.003,
+        0.03490658503988659
+      ],
+      "acceleration_spectral_density": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "initial_velocity_std": [
+        0.5,
+        0.5,
+        2.0
+      ],
+      "contact": {
+        "on_gap": 0.001,
+        "off_gap": 0.002,
+        "on_samples": 2,
+        "off_samples": 2
+      }
+    },
+    "perception_checks": {
+      "seeds": [
+        4100,
+        4101,
+        4102,
+        4103,
+        4104,
+        4105,
+        4106,
+        4107,
+        4108,
+        4109
+      ],
+      "friction": [
+        0.1,
+        0.2,
+        0.35,
+        0.6
+      ],
+      "push_speeds": [
+        0.1,
+        0.3
+      ],
+      "episode_duration": 1.2,
+      "push_duration": 0.6,
+      "retreat_speed": 0.2,
+      "contact_agreement_min": 0.95,
+      "latency_frequency": 0.5,
+      "latency_amplitude": 0.08,
+      "latency_duration": 8.0,
+      "latency_burn_in": 1.0,
+      "velocity_rmse_max": 0.1
+    },
+    "task": {
+      "max_steps": 200,
+      "max_tip_speed": 0.5,
+      "max_acceleration": 3.0,
+      "settle_time": 0.5,
+      "reset_posture_j3": [
+        0.0,
+        -0.5,
+        0.5,
+        -1.0,
+        1.0,
+        -1.5,
+        1.5,
+        -2.0,
+        2.0
+      ],
+      "reset_slab_displacement_max": 0.002,
+      "reset_slab_speed_max": 0.01,
+      "reset_optimizer": {
+        "max_iterations": 300,
+        "tolerance": 1e-10,
+        "clearance_tolerance": 1e-07
+      },
+      "success_speed": 0.01,
+      "success_hold_time": 0.2,
+      "clearance_query_cap": 0.5,
+      "nominal_mu": 0.35,
+      "reward": {
+        "gamma": 0.99,
+        "progress": 10.0,
+        "band_distance": 0.1,
+        "step": 0.1,
+        "success": 30.0,
+        "fall": 100.0,
+        "collision": 100.0,
+        "soft_distance": 0.04,
+        "edge_depth": 2.0,
+        "qp_intervention": 0.01,
+        "contact_progress": 2.0,
+        "first_contact": 1.0,
+        "slack_flag_threshold": 1e-06
+      }
+    },
+    "environment_checks": {
+      "random_episodes": 20,
+      "episode_seed": 9100,
+      "action_seed": 19100
+    },
+    "scene_checks": {
+      "stable_duration": 10.0,
+      "push_speed": 0.1,
+      "push_duration": 2.0,
+      "min_push_displacement": 0.1,
+      "reach_x": [
+        0.35,
+        0.5,
+        0.66
+      ],
+      "reach_y": [
+        -0.1,
+        0.0,
+        0.1
+      ],
+      "min_cabinet_clearance_start": 0.02,
+      "min_cabinet_clearance_reach": 0.0,
+      "min_finger_counter_clearance": 0.002,
+      "finger_counter_overlap_drop": 0.007
+    },
+    "render": {
+      "width": 640,
+      "height": 480,
+      "azimuth": 135.0,
+      "elevation": -25.0,
+      "distance": 2.0,
+      "lookat": [
+        0.35,
+        0.0,
+        0.2
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.11.18",
+    "mujoco": "3.3.2",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "gymnasium": "1.1.1",
+    "stable-baselines3": "2.6.0",
+    "torch": "2.6.0+cpu"
+  },
+  "extension": {
+    "package": "edgeslide_ext",
+    "label": "timing_serial",
+    "file_hashes": {
+      "edgeslide_ext/__init__.py": "dce4367807cdbb7346d35e25fecbd5bcfd3fa336ea7b8d565dd6ed0cd2496b47",
+      "edgeslide_ext/_v1path.py": "ca478cda8e7a67e076e5c4043ec3e9f52c0a2eca1c9c52e348397b59a4c82041",
+      "edgeslide_ext/ablation.py": "bde10ea4c5d2e1bb777f633b0966e81ca39be242f8077ccd5a15f42a52743e76",
+      "edgeslide_ext/compare.py": "1ee84fc27792329f28d5f2aa10d2137cde82bd77844f32f15bd9f87d7dd8319c",
+      "edgeslide_ext/diag_analysis.py": "eeb5b39c18074868c1b3038d6bc512a9c762d2782c3302fec2cb758a95e43336",
+      "edgeslide_ext/diagnostics.py": "eb88794526d70d639795d999827c80cda70c85c31f8ac123a22b2423eb701b36",
+      "edgeslide_ext/figures.py": "3ab9499ec60ade0cbd673aa54c6f225d81e34f4b892e0ec5bcc72c50d77d0545",
+      "edgeslide_ext/fixed_friction.py": "cf6f32b59932977e650e4ba39378127298cd119b28a5a5076daf33b2610810e0",
+      "edgeslide_ext/freeze.py": "f482e786b01e7e57197f028c0552778a865320e53076f3b616972c8480b61950",
+      "edgeslide_ext/matched.py": "d710ec9bef1442f22f3e69c9195bb45ae60c697958341118840bcf0abfaca574",
+      "edgeslide_ext/timing.py": "f23b70d65a012ca1eb4d6a0f1d5a9091c5ffd765d4040ad3740f6db2920766b4",
+      "pytest.ini": "8fa307d1ef787f3822b949dc90f1b3c405769c4eb97bb2e813b271109d9d8a90",
+      "tests/test_ablation_runner.py": "66a91b7615037e9ab978f9dcb8806ad43f586cac0d60e40c3a45ca6ccb6b8a3b",
+      "tests/test_compare.py": "042c0d9d4c818b34e9d930804bfaa89581099248c3dcd02b73a15a9b97cbb599",
+      "tests/test_diagnostics.py": "2d23a8100e0c1851fd935d921dcc2c9937dd205fdc38550359ed8d6209885517",
+      "tests/test_fixed_friction.py": "b2644809ac7a46daca620e24a0749e769610d798221747edc3ce1010ed70370b",
+      "tests/test_matched.py": "769c20d5e90d1bcd7f1fde312013596e127b86ee6b9a6a7848c55cb177c82138",
+      "tests/test_timing.py": "e1335b3e063dad3b06ac9106a4de0b31989317a5261fa78bb7f789d4d0a128a1"
+    },
+    "digest": "fd27a349508b87e0a5fb9669c541bc4835a4ee70636e38cd0cebc0a3b89a3b11",
+    "freeze_file": "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/freeze/ext_v1_main.json",
+    "freeze_check": {
+      "matches": true,
+      "changed": [],
+      "added": [],
+      "removed": [],
+      "frozen_digest": "fd27a349508b87e0a5fb9669c541bc4835a4ee70636e38cd0cebc0a3b89a3b11",
+      "current_digest": "fd27a349508b87e0a5fb9669c541bc4835a4ee70636e38cd0cebc0a3b89a3b11",
+      "version_label": "ext_v1_main"
+    }
+  },
+  "family": "mppi",
+  "controller": "N2",
+  "variant": "fixed005",
+  "ablation_variant": "fixed_mu_0p05_whole_coast_rotation",
+  "variant_definition": {
+    "filter_class": "edgeslide_ext.fixed_friction.FixedFrictionRotationFilter",
+    "fixed_effective_mu": 0.05,
+    "estimation_enabled": false,
+    "substitution": "eval.run_eval.AdaptiveRotationCoastFilter rebound inside worker processes only"
+  },
+  "diagnostics": false,
+  "max_steps": null,
+  "workers": 1,
+  "selection": {
+    "split": null,
+    "seeds": [
+      3000,
+      3001,
+      3002,
+      3003,
+      3004,
+      3005,
+      3006,
+      3007,
+      3008,
+      3009,
+      4000,
+      4001,
+      4002,
+      4003,
+      4004,
+      4005,
+      4006,
+      4007,
+      4008,
+      4009
+    ],
+    "training_seeds": null
+  },
+  "declared_cases_for_controller": 80,
+  "manifest_summary": [
+    {
+      "case_id": "main_N2_eval_id_3000_nominal",
+      "split": "eval_id",
+      "seed": 3000,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3001_nominal",
+      "split": "eval_id",
+      "seed": 3001,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3002_nominal",
+      "split": "eval_id",
+      "seed": 3002,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3003_nominal",
+      "split": "eval_id",
+      "seed": 3003,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3004_nominal",
+      "split": "eval_id",
+      "seed": 3004,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3005_nominal",
+      "split": "eval_id",
+      "seed": 3005,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3006_nominal",
+      "split": "eval_id",
+      "seed": 3006,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3007_nominal",
+      "split": "eval_id",
+      "seed": 3007,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3008_nominal",
+      "split": "eval_id",
+      "seed": 3008,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_id_3009_nominal",
+      "split": "eval_id",
+      "seed": 3009,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4000_nominal",
+      "split": "eval_ood",
+      "seed": 4000,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4001_nominal",
+      "split": "eval_ood",
+      "seed": 4001,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4002_nominal",
+      "split": "eval_ood",
+      "seed": 4002,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4003_nominal",
+      "split": "eval_ood",
+      "seed": 4003,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4004_nominal",
+      "split": "eval_ood",
+      "seed": 4004,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4005_nominal",
+      "split": "eval_ood",
+      "seed": 4005,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4006_nominal",
+      "split": "eval_ood",
+      "seed": 4006,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4007_nominal",
+      "split": "eval_ood",
+      "seed": 4007,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4008_nominal",
+      "split": "eval_ood",
+      "seed": 4008,
+      "training_seed": null
+    },
+    {
+      "case_id": "main_N2_eval_ood_4009_nominal",
+      "split": "eval_ood",
+      "seed": 4009,
+      "training_seed": null
+    }
+  ],
+  "manifest": [
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3000,
+        "split": "eval_id",
+        "mu": 0.2122205343495582,
+        "mass": 0.38295837792873966,
+        "com_offset": [
+          0.029091269740486675,
+          -0.015533477599806651
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 3265309855,
+        "controller_seed": 1299348050,
+        "slab_start_pose": [
+          0.536766140612656,
+          0.0007624442006635979,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.0020155985453079285,
+                0.3974837566482422,
+                -0.00014908463243482463,
+                -2.591641045898792,
+                0.00037247769939947016,
+                2.9891296687696682,
+                0.7869080400697016
+              ],
+              "position_error": 1.678876427953816e-05,
+              "rotation_error": 5.012734007166973e-06,
+              "joint_limit_margin": 0.4801589541012081,
+              "cabinet_clearance": 0.1717193387461438,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.0012963864746042056,
+                0.7563515254033937,
+                -0.00010495557944862127,
+                -1.8226816878552985,
+                0.00013517284100580937,
+                2.579066545107145,
+                0.7865038134319848
+              ],
+              "position_error": 3.217854279366841e-05,
+              "rotation_error": 3.333878514723144e-05,
+              "joint_limit_margin": 1.0064484745966062,
+              "cabinet_clearance": 0.2401389665871755,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.0012480459431134876,
+                0.8016635759960653,
+                -9.677957477231102e-05,
+                -1.7320814694566937,
+                0.00012185196208182193,
+                2.5337837737115856,
+                0.7864788163080896
+              ],
+              "position_error": 3.6913968203119414e-05,
+              "rotation_error": 3.873411543623768e-05,
+              "joint_limit_margin": 0.9611364240039346,
+              "cabinet_clearance": 0.2503253363661409,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3000_nominal",
+      "seed": 3000,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3001,
+        "split": "eval_id",
+        "mu": 0.19715089920135234,
+        "mass": 0.495057866134309,
+        "com_offset": [
+          0.013059034976502695,
+          0.024954594237604738
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 3638742732,
+        "controller_seed": 2136155886,
+        "slab_start_pose": [
+          0.5153189627450309,
+          0.04732194565135757,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.12232347555954169,
+                0.37423606892838157,
+                -0.0035181522894377456,
+                -2.648988870099649,
+                0.010974181979230429,
+                3.023217512379335,
+                0.8935474457769674
+              ],
+              "position_error": 3.124644568785086e-06,
+              "rotation_error": 1.0286141143707219e-05,
+              "joint_limit_margin": 0.4228111299003512,
+              "cabinet_clearance": 0.08970614618362804,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.07444806530665471,
+                0.7601970260601378,
+                -0.0005929919889542297,
+                -1.8149615638610668,
+                0.0007669336157096724,
+                2.5751911314560885,
+                0.8587678534382286
+              ],
+              "position_error": 3.029822531583693e-05,
+              "rotation_error": 3.292464169820656e-05,
+              "joint_limit_margin": 1.002602973939862,
+              "cabinet_clearance": 0.16490768984917073,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.07193512677831859,
+                0.8056519494497063,
+                -0.0003229552215834922,
+                -1.7241435379436398,
+                0.000410177595515084,
+                2.5298346613553258,
+                0.8567726610202099
+              ],
+              "position_error": 3.746020558455402e-05,
+              "rotation_error": 3.934339715664389e-05,
+              "joint_limit_margin": 0.9571480505502936,
+              "cabinet_clearance": 0.17609791458997673,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3001_nominal",
+      "seed": 3001,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3002,
+        "split": "eval_id",
+        "mu": 0.14302451875007652,
+        "mass": 1.3563571988768337,
+        "com_offset": [
+          0.020541179152572905,
+          0.0030514405546427023
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 1194049778,
+        "controller_seed": 755573997,
+        "slab_start_pose": [
+          0.5051443139255904,
+          -0.04050475299550315,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.10777523504518491,
+                0.36128549107711366,
+                0.0029897131059233306,
+                -2.681899650631093,
+                -0.010849209393746263,
+                3.0431830922822236,
+                0.6912176163931621
+              ],
+              "position_error": 2.1152861276771934e-05,
+              "rotation_error": 1.057781685916981e-05,
+              "joint_limit_margin": 0.38990034936890705,
+              "cabinet_clearance": 0.1630306911230105,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.0637217056509783,
+                0.7591644328635027,
+                0.0004746936722933109,
+                -1.8170339760596363,
+                -0.0006149483422573378,
+                2.576231771379917,
+                0.7225410167864871
+              ],
+              "position_error": 3.205600523624553e-05,
+              "rotation_error": 3.36277641660178e-05,
+              "joint_limit_margin": 1.0036355671364974,
+              "cabinet_clearance": 0.24068954449172994,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.061560303511858414,
+                0.804583879826823,
+                0.00023405209583090983,
+                -1.7262687123175613,
+                -0.00029799516086194785,
+                2.5308916623946742,
+                0.7242451855884379
+              ],
+              "position_error": 3.731354051031006e-05,
+              "rotation_error": 3.9180125468561404e-05,
+              "joint_limit_margin": 0.9582161201731769,
+              "cabinet_clearance": 0.2509320349122547,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3002_nominal",
+      "seed": 3002,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3003,
+        "split": "eval_id",
+        "mu": 0.5128016113550308,
+        "mass": 1.2933736870378911,
+        "com_offset": [
+          -0.005432360138687014,
+          -0.008925031291017214
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 536249345,
+        "controller_seed": 1344813324,
+        "slab_start_pose": [
+          0.4838992565815463,
+          -0.018591417516394336,
+          0.0
+        ],
+        "cabinet_height": 0.66,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.05254227168905629,
+                0.33571284550175107,
+                0.0011408964270959257,
+                -2.749877252016435,
+                -0.006874801514302652,
+                3.085587241563395,
+                0.7407985649221366
+              ],
+              "position_error": 1.2804975828073083e-06,
+              "rotation_error": 9.180655534550777e-06,
+              "joint_limit_margin": 0.3219227479835651,
+              "cabinet_clearance": 0.02514287947919489,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.029250052725700987,
+                0.7569484674219117,
+                0.0001887742487542698,
+                -1.8214826588013433,
+                -0.00024496438457118487,
+                2.578463412347472,
+                0.7564930068603676
+              ],
+              "position_error": 2.9778530530199306e-05,
+              "rotation_error": 3.233361694258961e-05,
+              "joint_limit_margin": 1.0058515325780881,
+              "cabinet_clearance": 0.1104561926102757,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.028255921415054765,
+                0.8022773469968614,
+                7.796578814945372e-05,
+                -1.730859520807236,
+                -9.986760447609491e-05,
+                2.533175675262208,
+                0.7572787738999254
+              ],
+              "position_error": 3.699693963748482e-05,
+              "rotation_error": 3.882732652476888e-05,
+              "joint_limit_margin": 0.9605226530031385,
+              "cabinet_clearance": 0.12199224338393963,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3003_nominal",
+      "seed": 3003,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3004,
+        "split": "eval_id",
+        "mu": 0.15140933799528214,
+        "mass": 0.5916278589883903,
+        "com_offset": [
+          -0.0033418600335885056,
+          0.008284181566043922
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 1577064613,
+        "controller_seed": 2645221167,
+        "slab_start_pose": [
+          0.5015351524635436,
+          -0.04893644641023662,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.1309315204221008,
+                0.3582565068748366,
+                0.0034398899014934634,
+                -2.689746600405268,
+                -0.013025449140562407,
+                3.0479939728074537,
+                0.670658741667761
+              ],
+              "position_error": 3.1206460115194383e-06,
+              "rotation_error": 1.142001285529393e-05,
+              "joint_limit_margin": 0.38205339959473195,
+              "cabinet_clearance": 0.08634714719831525,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.0768031368267875,
+                0.7604570500305401,
+                0.0004362157863060334,
+                -1.814440557214728,
+                -0.0005663521127510662,
+                2.57493152879808,
+                0.7093899548428803
+              ],
+              "position_error": 3.337446757478541e-05,
+              "rotation_error": 3.422516883645177e-05,
+              "joint_limit_margin": 1.0023429499694598,
+              "cabinet_clearance": 0.16503961539914228,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.0742184250693763,
+                0.805929316792327,
+                0.00016274352812224377,
+                -1.7235916625495444,
+                -0.0002090694814874289,
+                2.529560236779618,
+                0.7114646618774634
+              ],
+              "position_error": 3.749924747356865e-05,
+              "rotation_error": 3.938404351570682e-05,
+              "joint_limit_margin": 0.9568706832076729,
+              "cabinet_clearance": 0.17625249532299386,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3004_nominal",
+      "seed": 3004,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3005,
+        "split": "eval_id",
+        "mu": 0.16984751537805934,
+        "mass": 0.6235811028759755,
+        "com_offset": [
+          0.018801356497557334,
+          -0.012947998206730687
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 3891847715,
+        "controller_seed": 2400548965,
+        "slab_start_pose": [
+          0.5178869304462179,
+          -0.017930425165760232,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.04697358441723998,
+                0.3744776097778473,
+                0.0017707984208359536,
+                -2.6483758114047244,
+                -0.005479215931809556,
+                3.0228530239533424,
+                0.7455136134221518
+              ],
+              "position_error": 3.2008060548855578e-06,
+              "rotation_error": 2.3510376071675556e-06,
+              "joint_limit_margin": 0.42342418859527564,
+              "cabinet_clearance": 0.16637694172737827,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.02855775507615958,
+                0.7569073132256999,
+                0.0005319202854576182,
+                -1.8215654773077414,
+                -0.0006863083643088067,
+                2.5785048947130704,
+                0.7578079449128918
+              ],
+              "position_error": 2.9732466839326473e-05,
+              "rotation_error": 3.2304270599467354e-05,
+              "joint_limit_margin": 1.0058926867742999,
+              "cabinet_clearance": 0.2402529608041409,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.027544998042381398,
+                0.8022344472612764,
+                0.00038381000550803907,
+                -1.7309450070753383,
+                -0.00048450233547842227,
+                2.5332181707679435,
+                0.7585178517269183
+              ],
+              "position_error": 3.699095037395375e-05,
+              "rotation_error": 3.882255743710839e-05,
+              "joint_limit_margin": 0.9605655527387236,
+              "cabinet_clearance": 0.2504496516204156,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3005_nominal",
+      "seed": 3005,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3006,
+        "split": "eval_id",
+        "mu": 0.19215510650655185,
+        "mass": 0.9454290118436113,
+        "com_offset": [
+          -0.028246529172033425,
+          0.024748307400864485
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 853874103,
+        "controller_seed": 2293739477,
+        "slab_start_pose": [
+          0.514434665715796,
+          0.04869221390643806,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.12626615835528218,
+                0.37336975431013936,
+                -0.0037056740217401418,
+                -2.651166579882263,
+                0.011660578024642081,
+                3.024527872906995,
+                0.8966309673165127
+              ],
+              "position_error": 3.2134806235563244e-06,
+              "rotation_error": 1.0611393223480492e-05,
+              "joint_limit_margin": 0.4206334201177371,
+              "cabinet_clearance": 0.16573855672134707,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.0766596957077974,
+                0.7604228260375462,
+                -0.000675021089255642,
+                -1.8145084637567572,
+                0.0008723450115698806,
+                2.574963845925639,
+                0.8608312771488217
+              ],
+              "position_error": 3.041481604323474e-05,
+              "rotation_error": 3.301376804501328e-05,
+              "joint_limit_margin": 1.0023771739624538,
+              "cabinet_clearance": 0.2408750815277756,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.07406453398486655,
+                0.8058867997993563,
+                -0.00038925155312139056,
+                -1.7236763230549144,
+                0.0004935145109898931,
+                2.52960229835511,
+                0.8587880359340485
+              ],
+              "position_error": 3.749259057443182e-05,
+              "rotation_error": 3.9379988760310244e-05,
+              "joint_limit_margin": 0.9569132002006436,
+              "cabinet_clearance": 0.2511359383935886,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3006_nominal",
+      "seed": 3006,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3007,
+        "split": "eval_id",
+        "mu": 0.33809471285286863,
+        "mass": 1.3233140143675903,
+        "com_offset": [
+          0.024749377294054374,
+          -0.013487223195077672
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 1958731130,
+        "controller_seed": 176247017,
+        "slab_start_pose": [
+          0.5384413827251827,
+          -0.00451955752743044,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.011290156178742098,
+                0.3995623424652939,
+                0.0004946783106680784,
+                -2.58643441449691,
+                -0.001162337915522177,
+                2.9860027296714904,
+                0.7757122413567936
+              ],
+              "position_error": 4.615664926970883e-05,
+              "rotation_error": 1.375710395751395e-05,
+              "joint_limit_margin": 0.4853655855030903,
+              "cabinet_clearance": 0.09531005823737602,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.007211629824145453,
+                0.7563866072338437,
+                0.00014571172440160833,
+                -1.8226109466461078,
+                -0.0001880735953842799,
+                2.5790306996022765,
+                0.7784516546818047
+              ],
+              "position_error": 3.16596770093865e-05,
+              "rotation_error": 3.316055728015931e-05,
+              "joint_limit_margin": 1.0064133927661563,
+              "cabinet_clearance": 0.1642080840776449,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.006949162553168368,
+                0.8016988665732524,
+                0.00010149798503013792,
+                -1.7320112067428468,
+                -0.00012812570808156716,
+                2.5337488055893,
+                0.7786248116576417
+              ],
+              "position_error": 3.691859810920702e-05,
+              "rotation_error": 3.87395392722554e-05,
+              "joint_limit_margin": 0.9611011334267475,
+              "cabinet_clearance": 0.1753439860478448,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3007_nominal",
+      "seed": 3007,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3008,
+        "split": "eval_id",
+        "mu": 0.305800459410443,
+        "mass": 0.7623397266416657,
+        "com_offset": [
+          0.017971788636224638,
+          -0.01771937569408051
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 3760436316,
+        "controller_seed": 3130585695,
+        "slab_start_pose": [
+          0.4894149618396563,
+          -0.0048543490801748815,
+          0.0
+        ],
+        "cabinet_height": 0.66,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.01350295628629315,
+                0.34120996212390403,
+                0.0003097238491030312,
+                -2.7348728089007124,
+                -0.0016119917003024474,
+                3.0760813611111275,
+                0.7737959246000332
+              ],
+              "position_error": 8.540139167081396e-07,
+              "rotation_error": 2.3227695314688125e-06,
+              "joint_limit_margin": 0.3369271910992877,
+              "cabinet_clearance": 0.026285659299446217,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.007618938219966077,
+                0.7563487078621293,
+                2.8745688753856706e-05,
+                -1.8226752122722258,
+                -3.7696683636527826e-05,
+                2.5790606562627456,
+                0.7778319444912867
+              ],
+              "position_error": 4.771234687597798e-05,
+              "rotation_error": 3.673861707107315e-05,
+              "joint_limit_margin": 1.0064512921378705,
+              "cabinet_clearance": 0.11030782078567793,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.007357229885014388,
+                0.8017044309252527,
+                -3.2271380504332554e-06,
+                -1.7320001209763316,
+                3.5991110406571995e-06,
+                2.5337432939481177,
+                0.7780358041909542
+              ],
+              "position_error": 3.6923913062101674e-05,
+              "rotation_error": 3.874308793929187e-05,
+              "joint_limit_margin": 0.9610955690747472,
+              "cabinet_clearance": 0.12184551269791444,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3008_nominal",
+      "seed": 3008,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_id",
+      "episode": {
+        "seed": 3009,
+        "split": "eval_id",
+        "mu": 0.238394810818875,
+        "mass": 1.428102701863503,
+        "com_offset": [
+          0.014575933068812906,
+          -0.0199601981996525
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 610427054,
+        "controller_seed": 476696735,
+        "slab_start_pose": [
+          0.4941289749003694,
+          0.02444342483341956,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.06763402128230463,
+                0.34724313000893986,
+                -0.0019317211307055926,
+                -2.718675045298122,
+                0.008808760029901587,
+                3.065915245624341,
+                0.8424305787247558
+              ],
+              "position_error": 1.6318650281908704e-06,
+              "rotation_error": 8.76895844387215e-06,
+              "joint_limit_margin": 0.3531249547018782,
+              "cabinet_clearance": 0.15969833101188735,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.03882765761394122,
+                0.7573659913292999,
+                -0.0006300299811147364,
+                -1.8206496020671654,
+                0.0008139391561243886,
+                2.5780500270835294,
+                0.8230795999007622
+              ],
+              "position_error": 3.7005814951499807e-05,
+              "rotation_error": 3.473891381981042e-05,
+              "joint_limit_margin": 1.0054340086706999,
+              "cabinet_clearance": 0.24031474281801468,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.037479410651616966,
+                0.8027255888886224,
+                -0.00045698955944262356,
+                -1.729967327122788,
+                0.0005770817174385119,
+                2.5327316574335508,
+                0.8220861262335929
+              ],
+              "position_error": 3.7060339364794175e-05,
+              "rotation_error": 3.88994810550373e-05,
+              "joint_limit_margin": 0.9600744111113775,
+              "cabinet_clearance": 0.25052124330410847,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_id_3009_nominal",
+      "seed": 3009,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4000,
+        "split": "eval_ood",
+        "mu": 0.0671921274889364,
+        "mass": 0.9488660509379869,
+        "com_offset": [
+          -0.02839421175563716,
+          0.014715217763109474
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 4038739837,
+        "controller_seed": 4045539988,
+        "slab_start_pose": [
+          0.5293095779138212,
+          0.04302342677627288,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.10744297496266718,
+                0.39082472067269197,
+                -0.0032098774006991456,
+                -2.6079127554424626,
+                0.008535842516636177,
+                2.9987395043347336,
+                0.8814270245029804
+              ],
+              "position_error": 2.6600221895729045e-05,
+              "rotation_error": 1.2049706081631493e-05,
+              "joint_limit_margin": 0.4638872445575375,
+              "cabinet_clearance": 0.1699196777320182,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.06789767450753448,
+                0.7595183506836697,
+                -0.0007319273633368726,
+                -1.8163273519710457,
+                0.0009462978340404426,
+                2.5758800252001572,
+                0.851965465497354
+              ],
+              "position_error": 3.6017351204692137e-05,
+              "rotation_error": 3.4818010256049696e-05,
+              "joint_limit_margin": 1.0032816493163303,
+              "cabinet_clearance": 0.2407077365081162,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.06558273090891135,
+                0.8049591039443591,
+                -0.0004650120866786536,
+                -1.725522154250824,
+                0.0005883602297691244,
+                2.530520277970884,
+                0.8501756661209605
+              ],
+              "position_error": 3.736643483999393e-05,
+              "rotation_error": 3.9240624338165684e-05,
+              "joint_limit_margin": 0.9578408960556408,
+              "cabinet_clearance": 0.2509541906604961,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4000_nominal",
+      "seed": 4000,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4001,
+        "split": "eval_ood",
+        "mu": 0.08784074545110565,
+        "mass": 0.46349784516647685,
+        "com_offset": [
+          -0.0008168393346000002,
+          0.01555017091788953
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 149345672,
+        "controller_seed": 2510693062,
+        "slab_start_pose": [
+          0.5160149391732418,
+          0.03217015221459853,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.0847511191203567,
+                0.3732745143568455,
+                -0.0032946803089936097,
+                -2.6513966767824786,
+                0.010306500231331693,
+                3.024665927211675,
+                0.8568444246284693
+              ],
+              "position_error": 8.236377316649166e-06,
+              "rotation_error": 3.0068467356642983e-06,
+              "joint_limit_margin": 0.4204033232175215,
+              "cabinet_clearance": 0.08967104900850209,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.05137800428531475,
+                0.758130225022707,
+                -0.001126875633815666,
+                -1.8191105506337724,
+                0.0014523889081773688,
+                2.577272495365282,
+                0.8347297318809113
+              ],
+              "position_error": 3.0012969297845503e-05,
+              "rotation_error": 3.2589256711461004e-05,
+              "joint_limit_margin": 1.0046697749772928,
+              "cabinet_clearance": 0.1645149843953931,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.04955671092692571,
+                0.8035046861631575,
+                -0.0008613209751934618,
+                -1.7284168666053612,
+                0.0010859068022362002,
+                2.5319600658147157,
+                0.8334659691927689
+              ],
+              "position_error": 3.7164587074409775e-05,
+              "rotation_error": 3.9021819063612396e-05,
+              "joint_limit_margin": 0.9592953138368424,
+              "cabinet_clearance": 0.17567445283994018,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4001_nominal",
+      "seed": 4001,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4002,
+        "split": "eval_ood",
+        "mu": 0.05181037124544422,
+        "mass": 1.127525693754844,
+        "com_offset": [
+          0.0008470263724237731,
+          0.024401656277020706
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 2172927600,
+        "controller_seed": 3273041894,
+        "slab_start_pose": [
+          0.5447159271441538,
+          -0.02632638893883621,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.06506761909337981,
+                0.40888842943694614,
+                0.003029583206927384,
+                -2.5643602660159033,
+                -0.007216045453124023,
+                2.9732466418160985,
+                0.730225258051739
+              ],
+              "position_error": 3.961341228247173e-06,
+              "rotation_error": 6.0505373174687155e-06,
+              "joint_limit_margin": 0.5074397339840968,
+              "cabinet_clearance": 0.17421378361046705,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.042318642712006124,
+                0.7575429060685679,
+                0.001186030060328055,
+                -1.8202896037429253,
+                -0.0015283277833522584,
+                2.577864338467306,
+                0.7452337018612554
+              ],
+              "position_error": 3.0408955686904503e-05,
+              "rotation_error": 3.275821215856235e-05,
+              "joint_limit_margin": 1.005257093931432,
+              "cabinet_clearance": 0.24037481758331733,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.040773953410977004,
+                0.8028960029745902,
+                0.0009244568729948458,
+                -1.729628481964845,
+                -0.0011650039841063187,
+                2.5325628526154795,
+                0.7462223459528798
+              ],
+              "position_error": 3.708109904745077e-05,
+              "rotation_error": 3.892947586277566e-05,
+              "joint_limit_margin": 0.9599039970254097,
+              "cabinet_clearance": 0.2505846106739124,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4002_nominal",
+      "seed": 4002,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4003,
+        "split": "eval_ood",
+        "mu": 0.08209179520955459,
+        "mass": 0.35264758021886944,
+        "com_offset": [
+          -0.011571912954828168,
+          -0.002738925402095263
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 2364469916,
+        "controller_seed": 1480797293,
+        "slab_start_pose": [
+          0.5321979917132065,
+          -0.04108190719154704,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.1025078316447037,
+                0.3942423731708951,
+                0.003470733398099362,
+                -2.599588369805087,
+                -0.00900007647045653,
+                2.993828439177749,
+                0.6949951732236188
+              ],
+              "position_error": 1.0634894271622264e-05,
+              "rotation_error": 1.0051029880904745e-05,
+              "joint_limit_margin": 0.4722116301949133,
+              "cabinet_clearance": 0.09408407379584785,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.06509203306138484,
+                0.7592410070735093,
+                0.000951110867471453,
+                -1.816882459943833,
+                -0.0012276199154546842,
+                2.5761571327631696,
+                0.7220332371983373
+              ],
+              "position_error": 3.4363404010407136e-05,
+              "rotation_error": 3.437308356859745e-05,
+              "joint_limit_margin": 1.0035589929264908,
+              "cabinet_clearance": 0.16479197220084807,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.06282829686024943,
+                0.8046679723145028,
+                0.0006521547401012175,
+                -1.726101588751389,
+                -0.0008233566959766846,
+                2.5308084185142286,
+                0.7236973755251725
+              ],
+              "position_error": 3.7325491404515325e-05,
+              "rotation_error": 3.919846538585404e-05,
+              "joint_limit_margin": 0.9581320276854971,
+              "cabinet_clearance": 0.1759832590021385,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4003_nominal",
+      "seed": 4003,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4004,
+        "split": "eval_ood",
+        "mu": 0.07612018997034611,
+        "mass": 1.4914068750071663,
+        "com_offset": [
+          0.028098601638187844,
+          -0.01468307222638536
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 3773634482,
+        "controller_seed": 3205467768,
+        "slab_start_pose": [
+          0.5156744968192922,
+          0.052489107246500286,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.13599715450134595,
+                0.3754335147449502,
+                -0.004260567223887393,
+                -2.645987947375437,
+                0.013120973608985047,
+                3.02141027905523,
+                0.9044028060476665
+              ],
+              "position_error": 3.574358820170992e-06,
+              "rotation_error": 1.1283749564877503e-05,
+              "joint_limit_margin": 0.425812052624563,
+              "cabinet_clearance": 0.08988651178631948,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.08280604309299253,
+                0.7610835286087719,
+                -0.0009245472918052945,
+                -1.8131830530758357,
+                0.0011927029417706859,
+                2.5742988878961626,
+                0.8665272599728748
+              ],
+              "position_error": 3.0356740156603713e-05,
+              "rotation_error": 3.3039747534061656e-05,
+              "joint_limit_margin": 1.0017164713912279,
+              "cabinet_clearance": 0.1650749938734406,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.07997989283679445,
+                0.8065728844558498,
+                -0.0005924844677671436,
+                -1.722311563606891,
+                0.000748848228558571,
+                2.528923590468423,
+                0.8643541987251636
+              ],
+              "position_error": 3.7587159317337085e-05,
+              "rotation_error": 3.948728222614332e-05,
+              "joint_limit_margin": 0.9562271155441501,
+              "cabinet_clearance": 0.17627840201127515,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4004_nominal",
+      "seed": 4004,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4005,
+        "split": "eval_ood",
+        "mu": 0.08612986436536055,
+        "mass": 1.448081474570595,
+        "com_offset": [
+          -0.020957721415815568,
+          -0.022131856112898526
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 4242778132,
+        "controller_seed": 3872583788,
+        "slab_start_pose": [
+          0.4956354727710671,
+          -0.029969769583240543,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.08243852463982428,
+                0.3493634943172741,
+                0.0023583722022005073,
+                -2.7130413560701507,
+                -0.01033063695784104,
+                3.062401260309361,
+                0.7154756692423195
+              ],
+              "position_error": 2.351056627564321e-06,
+              "rotation_error": 1.0250057915539174e-05,
+              "joint_limit_margin": 0.35875864392984935,
+              "cabinet_clearance": 0.160223155212912,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.04746401587842201,
+                0.7578831203981128,
+                0.0006410440634694667,
+                -1.8196100684943413,
+                -0.0008285501672996836,
+                2.5775274606118854,
+                0.7391003015323506
+              ],
+              "position_error": 3.606568167859353e-05,
+              "rotation_error": 3.460978280080984e-05,
+              "joint_limit_margin": 1.004916879601887,
+              "cabinet_clearance": 0.24044200440109337,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.04581631530927821,
+                0.8032609538052187,
+                0.00042755749720108506,
+                -1.7289016568914255,
+                -0.0005404444357742509,
+                2.5322014369820183,
+                0.7403225044568436
+              ],
+              "position_error": 3.7133158843742886e-05,
+              "rotation_error": 3.898114045737521e-05,
+              "joint_limit_margin": 0.9595390461947813,
+              "cabinet_clearance": 0.2506611130961983,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4005_nominal",
+      "seed": 4005,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4006,
+        "split": "eval_ood",
+        "mu": 0.057230401995218706,
+        "mass": 0.6463207781215747,
+        "com_offset": [
+          0.02483349984009376,
+          0.013403741888508534
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 4014110229,
+        "controller_seed": 658209466,
+        "slab_start_pose": [
+          0.5290162447835767,
+          0.009935846509219054,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.025567489572787004,
+                0.38785793132483204,
+                -0.0011508278496803793,
+                -2.6151774723600294,
+                0.0031503391969825256,
+                3.003037086160642,
+                0.8067800227293129
+              ],
+              "position_error": 3.6265171753886277e-06,
+              "rotation_error": 2.5994170881540416e-06,
+              "joint_limit_margin": 0.4566225276399707,
+              "cabinet_clearance": 0.09288221101149448,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.016035359240639587,
+                0.7565129793113836,
+                -0.0005040268573506685,
+                -1.8223612082343101,
+                0.0006500774766893069,
+                2.578908388042845,
+                0.80051700201088
+              ],
+              "position_error": 3.5910276343111114e-05,
+              "rotation_error": 3.436942144066706e-05,
+              "joint_limit_margin": 1.0062870206886163,
+              "cabinet_clearance": 0.16422020712419527,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.01545297462516317,
+                0.8018381610109879,
+                -0.0004091675457068366,
+                -1.7317339701137964,
+                0.0005157390381388545,
+                2.533610785041142,
+                0.8001430608003931
+              ],
+              "position_error": 3.693882899164949e-05,
+              "rotation_error": 3.876259788505889e-05,
+              "joint_limit_margin": 0.960961838989012,
+              "cabinet_clearance": 0.1753586121589279,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4006_nominal",
+      "seed": 4006,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4007,
+        "split": "eval_ood",
+        "mu": 0.0873372360305967,
+        "mass": 1.079366114621875,
+        "com_offset": [
+          0.014186285921296851,
+          0.005441729643954403
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 3951476137,
+        "controller_seed": 1645051279,
+        "slab_start_pose": [
+          0.5000245752109311,
+          0.03850633383311455,
+          0.0
+        ],
+        "cabinet_height": 0.66,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                0.1044488052058399,
+                0.3551731458535984,
+                -0.003075288975318125,
+                -2.6977552645263363,
+                0.012207650383145504,
+                3.0529239064261655,
+                0.8748018382567329
+              ],
+              "position_error": 8.940354036967277e-06,
+              "rotation_error": 1.2277599969989125e-05,
+              "joint_limit_margin": 0.3740447354736638,
+              "cabinet_clearance": 0.028834151645429962,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                0.06093441920532362,
+                0.7588899612231391,
+                -0.0008035527457526989,
+                -1.8175864909840584,
+                0.0010377708195885892,
+                2.5765101125406473,
+                0.8448722988526158
+              ],
+              "position_error": 3.3861787653107145e-05,
+              "rotation_error": 3.418634064679709e-05,
+              "joint_limit_margin": 1.0039100387768607,
+              "cabinet_clearance": 0.1107060479349985,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                0.0588388509143331,
+                0.8043024768286091,
+                -0.0005481370471256108,
+                -1.7268288490454489,
+                0.0006925625668737608,
+                2.531170210862397,
+                0.843288428355489
+              ],
+              "position_error": 3.727545893451793e-05,
+              "rotation_error": 3.914102633594751e-05,
+              "joint_limit_margin": 0.9584975231713908,
+              "cabinet_clearance": 0.12227001295550892,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4007_nominal",
+      "seed": 4007,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4008,
+        "split": "eval_ood",
+        "mu": 0.09425098402678751,
+        "mass": 1.4584620685315788,
+        "com_offset": [
+          0.008153234170107236,
+          -0.023292280634794854
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 1525244132,
+        "controller_seed": 618700615,
+        "slab_start_pose": [
+          0.4840555253682668,
+          -0.018488167298143503,
+          0.0
+        ],
+        "cabinet_height": 0.72,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.05223178067242071,
+                0.33587438477892734,
+                0.0011386264854445736,
+                -2.7494327773683755,
+                -0.006828338846132872,
+                3.0853043337595945,
+                0.741060342981516
+              ],
+              "position_error": 1.266936272701031e-06,
+              "rotation_error": 9.081111351474509e-06,
+              "joint_limit_margin": 0.32236722263162454,
+              "cabinet_clearance": 0.08165144448951946,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.029088512661837974,
+                0.7569419405035245,
+                0.00018854528763129292,
+                -1.8214957738665551,
+                -0.00024465757337731504,
+                2.5784699924942105,
+                0.7566541203800451
+              ],
+              "position_error": 2.9766294918712484e-05,
+              "rotation_error": 3.232527918041975e-05,
+              "joint_limit_margin": 1.0058580594964754,
+              "cabinet_clearance": 0.1643282600077468,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.028099729096403115,
+                0.8022705352912833,
+                7.821548339375766e-05,
+                -1.7308730814027744,
+                -0.0001001719270998602,
+                2.5331824232698756,
+                0.7574353876893963
+              ],
+              "position_error": 3.6996005773195096e-05,
+              "rotation_error": 3.8826288162357864e-05,
+              "joint_limit_margin": 0.9605294647087166,
+              "cabinet_clearance": 0.17547412695778516,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4008_nominal",
+      "seed": 4008,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    },
+    {
+      "suite": "main",
+      "controller": "N2",
+      "split": "eval_ood",
+      "episode": {
+        "seed": 4009,
+        "split": "eval_ood",
+        "mu": 0.05037705589748117,
+        "mass": 0.757408171695317,
+        "com_offset": [
+          0.013347423405126874,
+          -0.005450895316203776
+        ],
+        "band": [
+          0.03,
+          0.05
+        ],
+        "band_target": 0.04,
+        "perception_seed": 2971053076,
+        "controller_seed": 3744925437,
+        "slab_start_pose": [
+          0.49862081609969783,
+          -0.00819267656194831,
+          0.0
+        ],
+        "cabinet_height": 0.8,
+        "reachability": {
+          "attempts": 1,
+          "valid": true,
+          "poses": [
+            {
+              "pose": "start",
+              "valid": true,
+              "q": [
+                -0.022361825059624182,
+                0.35151713606384105,
+                0.0006340824552080609,
+                -2.707354833809052,
+                -0.0026712505520209125,
+                3.058871369031883,
+                0.766294178072525
+              ],
+              "position_error": 6.437228196706922e-07,
+              "rotation_error": 2.4420772515544627e-06,
+              "joint_limit_margin": 0.364445166190948,
+              "cabinet_clearance": 0.16088362481790955,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_low",
+              "valid": true,
+              "q": [
+                -0.01294211815878169,
+                0.7564614721205144,
+                0.00013314863364439312,
+                -1.8224627098377129,
+                -0.0001724545348225722,
+                2.578958148956084,
+                0.7726988491463859
+              ],
+              "position_error": 3.431502269525255e-05,
+              "rotation_error": 3.398375754017623e-05,
+              "joint_limit_margin": 1.0063385278794854,
+              "cabinet_clearance": 0.24016436528460597,
+              "link_collision": false
+            },
+            {
+              "pose": "goal_high",
+              "valid": true,
+              "q": [
+                -0.01249225238891846,
+                0.8017819008680409,
+                7.439868299266213e-05,
+                -1.7318458852842824,
+                -9.438720987923509e-05,
+                2.533666532323912,
+                0.7730352650733052
+              ],
+              "position_error": 3.693071067649879e-05,
+              "rotation_error": 3.875263399119481e-05,
+              "joint_limit_margin": 0.961018099131959,
+              "cabinet_clearance": 0.250354300958844,
+              "link_collision": false
+            }
+          ]
+        }
+      },
+      "friction_ratio": null,
+      "case_id": "main_N2_eval_ood_4009_nominal",
+      "seed": 4009,
+      "ablation_variant": "fixed_mu_0p05_whole_coast_rotation"
+    }
+  ],
+  "config": {
+    "schema_version": 1,
+    "main_controllers": [
+      "S0",
+      "B1",
+      "B2",
+      "N1",
+      "N2",
+      "Oracle"
+    ],
+    "splits": [
+      "eval_id",
+      "eval_ood"
+    ],
+    "b6_per_split": 10,
+    "sweep_controllers": [
+      "B1",
+      "B2",
+      "B6",
+      "N1",
+      "N2",
+      "Oracle"
+    ],
+    "sweep_ratios": [
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "sweep_split": "eval_id",
+    "sweep_episodes": 20,
+    "workers": 4,
+    "expected_episodes": 1100,
+    "expected_summary_rows": 44
+  },
+  "controller_model": {
+    "controller_bound_model": "whole_coast_rotation_budget_v1",
+    "controller_coast_parameters": {
+      "eps": 0.00029,
+      "tau_h": 0.00973821623162252,
+      "k": 1.5,
+      "tau_eff": 0.07765004408671983,
+      "g": 9.81
+    },
+    "model_adopted": true,
+    "candidate": "data/calibration/rotation_envelope.json",
+    "candidate_sha256": "6f66ed034b0079009e46f3f1ab56dbab241db869feec6491bcf5927b8ee3c669"
+  },
+  "source_hashes": {
+    "assets/franka_emika_panda/LICENSE": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+    "assets/franka_emika_panda/NOTICE": "6e0bf75201c2b9773f3f2288f25907e55c1da5ec330d8c48548c1d1240f4201d",
+    "assets/franka_emika_panda/assets/finger_0.obj": "215098c0fcdf7192f6c503a37cf49e3efecf8a9e1320f02b17c5584d89cc5b2c",
+    "assets/franka_emika_panda/assets/finger_1.obj": "cf239e9aca26bba09dbbf1c544c47d87cfc9a2f0637c8bb786af750b6d4eca44",
+    "assets/franka_emika_panda/assets/hand.stl": "94493e94f30fe940f2c8ca2f155c3bbe67bbff406d3edf5e261670d2f0f6e2ed",
+    "assets/franka_emika_panda/assets/hand_0.obj": "b94aab901086f85df04c019b30f43bf9aa23a7ad0443ec80a8c14662a41cabd2",
+    "assets/franka_emika_panda/assets/hand_1.obj": "cd76f7494bb314406a1819c46eb826ee254894f87235714f604a470653d9badb",
+    "assets/franka_emika_panda/assets/hand_2.obj": "e0f44a71712afa5b98eb20355eff17763d3e2e19f459b2bef19abed3727e64b3",
+    "assets/franka_emika_panda/assets/hand_3.obj": "a431a06d99e88a1b322b3122a01424ee7704daeaad0bc343b90b9604f014ad0c",
+    "assets/franka_emika_panda/assets/hand_4.obj": "21f96ef6a8de082e41b1ea9834f1043de359e5d60305541bcb63539581f53bff",
+    "assets/franka_emika_panda/assets/link0.stl": "dfc6d94330de8ddb005b311bfdba9f3b8e1aa7c256b71592ee7ff32cb9a9a5aa",
+    "assets/franka_emika_panda/assets/link0_0.obj": "6b9f41a4c203540daaeb7a33cc3d0d6c6a32dc8bba187074eeaf97b3e36b3f9c",
+    "assets/franka_emika_panda/assets/link0_1.obj": "57673d2ee2a9db2e10c8986ae57c56a7c39c012b60fd26d7d8549553b664a5ed",
+    "assets/franka_emika_panda/assets/link0_10.obj": "c9198b9d8534d628d097b0f2b239bb30343353182df098ce0d9db6bc13326848",
+    "assets/franka_emika_panda/assets/link0_11.obj": "f0adec78d6677b7799d25121981270e8bfe119b5c18d08a91ee37a54ad75f65c",
+    "assets/franka_emika_panda/assets/link0_2.obj": "1ca435a2a87a9608a146a47955724d43dd7ce10fc3dd3018800aa98f8ba86e05",
+    "assets/franka_emika_panda/assets/link0_3.obj": "3e9c6334d2b3b47944af3458ee5f20519abc20fe7ee23063bb53405ccab28046",
+    "assets/franka_emika_panda/assets/link0_4.obj": "215d25789704936120f119c0bc1cc7f68516dd3f8f1df61457b71acac3873f26",
+    "assets/franka_emika_panda/assets/link0_5.obj": "9361b104e93743045107aa5b15fb1a0835ba9c1f355aae71f56403cf6a9c33f6",
+    "assets/franka_emika_panda/assets/link0_7.obj": "2dc0b8ebbbc80e4c065d71e195adbc384f673438641fac82b07b801b4d2837cb",
+    "assets/franka_emika_panda/assets/link0_8.obj": "3b8c436999db5586b8eb47bed2b0aa7de6993868b2681b4c04246eeac42fdb7a",
+    "assets/franka_emika_panda/assets/link0_9.obj": "45178f97d2b5da6bce11f610212c4ef7d08c73db33a4fc38e1b7f66b93d023f5",
+    "assets/franka_emika_panda/assets/link1.obj": "51091e776b16babdbe2f3849b5c041f921d1f11dd94ac19a0f1c81abf496fbae",
+    "assets/franka_emika_panda/assets/link1.stl": "e41a39a94108fcf56aacff603fc91ec80541f4c1af17b51a0de5617f5566e6d2",
+    "assets/franka_emika_panda/assets/link2.obj": "5c9f8e715de52c3eb71b475de35993b3b96081e02abea9f28c414768877fc59b",
+    "assets/franka_emika_panda/assets/link2.stl": "370f7605a0fae3529db169ded50f52f171024aa792d4d773bc84197301f6a039",
+    "assets/franka_emika_panda/assets/link3.stl": "0a8d638b9349c6c0eefc4e888636ac4838c4b27170f18a51699321118af709c1",
+    "assets/franka_emika_panda/assets/link3_0.obj": "ce2da87f51708e11b189249d41401065dabe89a06e251185a06cef4d5ff27178",
+    "assets/franka_emika_panda/assets/link3_1.obj": "2880b7753a7173f38fa87ee21da4dfc7fa7be46fbe07bac5aef9e128513cb118",
+    "assets/franka_emika_panda/assets/link3_2.obj": "670cff81ae84693769ca4ae658c154cf909d81167e7c8d22b70ea977f2504efa",
+    "assets/franka_emika_panda/assets/link3_3.obj": "30ede0c812efd0e0b767d134a4eae0b84e0fa407bb6325a5a555e0569b3a3ffd",
+    "assets/franka_emika_panda/assets/link4.stl": "0180ebb5772ec9840cb049750cffb29a9ddc90311752a16ea34757782ef9e48d",
+    "assets/franka_emika_panda/assets/link4_0.obj": "443bf6d178177cf347951ecf107ccd10ca444e605e375b67304579e5f948806f",
+    "assets/franka_emika_panda/assets/link4_1.obj": "ca935ec7cc8b3f0e86aa079c76b0b3bf593b1e9830bab0fa7131ac51577c74f0",
+    "assets/franka_emika_panda/assets/link4_2.obj": "c89caf26d379c35bb9e191ee2d91d09ab29ecc792b48d8bc10b39e5b38222175",
+    "assets/franka_emika_panda/assets/link4_3.obj": "1495d17f45bdb230cf58b0beef9da4e8c9cfe76a3d2d38da89017efe5e093136",
+    "assets/franka_emika_panda/assets/link5_0.obj": "a3238b8f2af0f2eb66d9fe63dc5d41ac52d5d38507241b5ed10e3cb019ab3e71",
+    "assets/franka_emika_panda/assets/link5_1.obj": "9d994bbf83ec241e301b5197a6846da13f2a4a0582edb2c0f76962c5549649d6",
+    "assets/franka_emika_panda/assets/link5_2.obj": "83b4ffe9f772cd7fe182e98640650eebc899aaf01842656574b0416c90dd40a4",
+    "assets/franka_emika_panda/assets/link5_collision_0.obj": "3e5aa75fb13f193555c3dfb999df91d81df25006a5c3af5338297d78137c129b",
+    "assets/franka_emika_panda/assets/link5_collision_1.obj": "87cd8f621071df010f774cbde789282b8463840dfe704f8bdfa2e29be0142e15",
+    "assets/franka_emika_panda/assets/link5_collision_2.obj": "823ab6c8f7b1d79e0844fa071d82a03499ff68e34fddb1ba3451032c22736040",
+    "assets/franka_emika_panda/assets/link6.stl": "20b768e99a0e0440b5754dcca108016434e57937cc356acd9c352ccd3cb27f77",
+    "assets/franka_emika_panda/assets/link6_0.obj": "0504c70ebf1b284ee8faae7dcb896b8830bc672a6552015dd5dbd121fa031fb9",
+    "assets/franka_emika_panda/assets/link6_1.obj": "45f7ca77695198b6d86ec2417ad4e42e6275044f0f96266699ee8e1057757ac1",
+    "assets/franka_emika_panda/assets/link6_10.obj": "365f26c21d10332cab8d8704645cb46930c30b3085956f2d097498c793f24db4",
+    "assets/franka_emika_panda/assets/link6_11.obj": "8ae61e08b3ad064f25bbf03b22e59cc15d65883b5a7ce92711aff29df2493901",
+    "assets/franka_emika_panda/assets/link6_12.obj": "f28d1bfd62b0244ffd19fb35fe9edefdf583d3c9167db944e87185d919e1d021",
+    "assets/franka_emika_panda/assets/link6_13.obj": "0a55fa92dccb261d07200e6565fca4c850fd17f0c1ecf38821c0b97d51796c7d",
+    "assets/franka_emika_panda/assets/link6_14.obj": "750ae3ee4781e62e3a045c662195247b03f6642b05aa93104f08258e5f6eba26",
+    "assets/franka_emika_panda/assets/link6_15.obj": "5999c1c2497a004a7c4bbe034cdf13744f839d85ae7a11b1bc386c48a3e642e6",
+    "assets/franka_emika_panda/assets/link6_16.obj": "551d7a8b37c53e7a152d008b4e36992e5b5abe74a4be18b57ee6319c27def09f",
+    "assets/franka_emika_panda/assets/link6_2.obj": "e54eee4d8232947ee8af65afd5a067e09dac2da6e7e585cb1dccb65496457da0",
+    "assets/franka_emika_panda/assets/link6_3.obj": "d4f6a25ef32fa1fa4734146981994ee760232cb077c80fea6487d78a077c7f27",
+    "assets/franka_emika_panda/assets/link6_4.obj": "be353480fe71d46f7a96f0a3cbb7e112caaf8d88368826f321a36a253c8749b2",
+    "assets/franka_emika_panda/assets/link6_5.obj": "7c87664623c3e1a6cb330db273227a69626dc5e53b4caff1d4ee7911eb3340c6",
+    "assets/franka_emika_panda/assets/link6_6.obj": "8fbc031e0d07b795ebf99115c75223141caaba317cab569159f3d477a7821681",
+    "assets/franka_emika_panda/assets/link6_7.obj": "7dc5ebb799fe281aab27d6e84e7a4efa0a8e42da2369ec83de3ea3f206f62d73",
+    "assets/franka_emika_panda/assets/link6_8.obj": "e3f77381817a341030f9dcc4c4aa7c559f80411b453fd87eb0fefecca82151bf",
+    "assets/franka_emika_panda/assets/link6_9.obj": "25a56ea9b02a03b6cb5a81f31c54f54d0185e1a0b3937c37e4289d896e50215a",
+    "assets/franka_emika_panda/assets/link7.stl": "92ac6afcf7574c034d3170d8a68e95ac9048ab9d0dd5bbd8311b86e551b9ab1c",
+    "assets/franka_emika_panda/assets/link7_0.obj": "04586b0bde011715cfc22072ac72fe0717eb4d4817bcf665987ce6cd88eb2b93",
+    "assets/franka_emika_panda/assets/link7_1.obj": "c3f72289f394c9d6749a4a327fb11f05b203c37c95032c92f28019b40ebe7e00",
+    "assets/franka_emika_panda/assets/link7_2.obj": "d2faecedb304d0989040d082410378dc949dbbda23bd18c05134f08aae984db5",
+    "assets/franka_emika_panda/assets/link7_3.obj": "b62d87c4d4bdb7b281ed341d347c39dad0e50bf36aed8ac11d050073701d5f70",
+    "assets/franka_emika_panda/assets/link7_4.obj": "cb78ccb61fd4ad6c7bff4c4d2e6cb41e1964a5a3e1a28e67c0c6202371cfc018",
+    "assets/franka_emika_panda/assets/link7_5.obj": "099071d3090b51471ba52f4f90814fd3089f4975d196e4d488117073d0bfe491",
+    "assets/franka_emika_panda/assets/link7_6.obj": "99469e2d95ab74ce0292f2f16954c87a8a7dc16652e62e970fe37c94330a81bb",
+    "assets/franka_emika_panda/assets/link7_7.obj": "426c3db8a19373f3dc73d4bec672e948121b2914c10e2e7b9c7ea80643a19e54",
+    "assets/franka_emika_panda/panda.xml": "c047a49f3c770ff2393e2a74f7e0fbd9d99080a305407254f8ff53ac053cde3b",
+    "configs/env.yaml": "5bcd3ddf4356796f9c20a81851df9df88581673133c1c5d331b10cdfb5d53603",
+    "configs/episodes.yaml": "ad30794cb16ed05fe8deabbec6bd2827371d7a8ffa5565cd96f3dedc89c9fa95",
+    "configs/history.yaml": "c3cdf9391d2e280bfe3fe2f44f82daefc19c48c6fc75fa97d01aa2b76b3c48a1",
+    "configs/obs_spec.yaml": "801831b6cc8f9807feb33f7d56e7e403cb33fa3124f7409961e9d4c6ecb00ee4",
+    "data/calibration/arm_lag.json": "71cb86a9b735c1371637df8a575bc2d694ba5965f23424a7de5483d01953fe5a",
+    "data/calibration/contact_detector_deceleration.json": "b1f4123c8c237b964fdd0ababbe831ad45f9c756b0df584a8af548acf652c7be",
+    "data/calibration/mu_eff_map.json": "f262ec4d9868e5f3d7b07a32ab02cd92bc044bd757f0b1716ece3e9b18b1a82b",
+    "data/calibration/rotation_envelope.json": "6f66ed034b0079009e46f3f1ab56dbab241db869feec6491bcf5927b8ee3c669",
+    "data/episodes/eval_id.json": "079c3b5103ea584130e9575e5c1319e36400aae254870857efeac965fcf55cae",
+    "data/episodes/eval_ood.json": "34399b79f61cd3ac25d24d58d9e553228b86032d1a55047b1ed7ff4bb82af6c7",
+    "data/episodes/val.json": "b41a19935aeb41179742697f27ba7db239770d4c1ab1adfcd1207eec9ad14d1a",
+    "env/__init__.py": "0d18e2f0a883ea1f78ee9ec955c4f039234325852217f51c4732dd00addd97d5",
+    "env/arm_qp.py": "d640cf67d501ab600823564f4ef0f472f25ecf9ef7c1457223162c04ceafc9d1",
+    "env/contact_detector.py": "6795ecb67b6f90e200280fe335b1b3b7939bcf83f73d3043e65c61558cdcc5de",
+    "env/contact_geometry.py": "1e1fab5f79c92b2baee7f83822db5f84f2801c662198992936c0af256e134882",
+    "env/contact_innovation.py": "a8e99ba5ec4160f45e401e62bef4ec66d03b7df1f54d394f4bc6693ca2fd17f7",
+    "env/contact_observer.py": "bb1f96ca97c0af5ba9196f2186135c049702eef8d46fe63f7b0f93ff6bda1da0",
+    "env/contacts.py": "509f390a18a48b2e0cff7dd472a220ab50012807fa65e9b408c2348c218af51a",
+    "env/core.py": "9b89831a873f6213c4538ec0e91e2ab5b73a6719720c1ca0d627c502d2fab9ce",
+    "env/episodes.py": "9bfe62df721f0d97de80e1e58972967422275176952d564ffedefad2a7ee25a0",
+    "env/gym_env.py": "90e7ec643f8450c2f9cf8edafa6b47cb237a213673ada70c0dc0fea122571462",
+    "env/history.py": "a24becc85ce4079b26ac99086fccf6b553869704e8738fb151af387bdc19027a",
+    "env/kinematics.py": "c351e1e7d7df231b4847fdc07d5f9c67097ddecdfcb6cb31d8c71666b3382fba",
+    "env/observation.py": "6c72789ff062fe8544d1797e3ad422f96c1800f4aaa103aa7992d897513c9f55",
+    "env/params.py": "eaa1fd9938462e7b65a253becdafd99d20878a9693a8921136c6a6f44d3ae37f",
+    "env/perception.py": "813bec62a090779c4747ab5f604498295e8cc5b1d1172bb2a1dc29551315a4e2",
+    "env/reset.py": "2fc6acf93e1164378efec2da1f7c4fa5b16840d31b2de64dd644d142f541fbea",
+    "env/robot_motion.py": "1711542e2d8ac6a0170a4f1117fd5c847c2232ef9776093fef28f15ac6415b04",
+    "env/safety.py": "faf42916d0961d1ec6e2538dc7557b59b10cf08b89bd5a131ae971ebbea5cb03",
+    "env/scene.py": "a6f8de10c8c6eb86cb60668dd144d67a75b917c884f982d5e19c007dcae778f8",
+    "coast_envelope.py": "c6dec29c662826736d6342894e09046c83083cf12fdbf65a6a508e22462dbc78",
+    "configs/calibration.yaml": "76f5f02f4ae03215ea0c76050b7d74a80a9786c8be0e1e02dea1064a0c8a719e",
+    "configs/controller_bound.json": "c79b27a9b62285f01b25b2bb558d545b7a846ca0158dd133b36ba27d12005dc0",
+    "configs/evaluation.yaml": "abeea2226f1933ec26d73564715cea90b1fbc71ffb83a4c76617a3723adfecde",
+    "configs/filters.yaml": "9333747c336fe341c10bcb0f0c3fd15c2cd39ce174347999a56970ad83309064",
+    "configs/friction_estimator.yaml": "e1a03d38ed845c634f0aaf472dd60855897980b14b475ec7566b3a893f0e3e68",
+    "configs/mppi.yaml": "c0b57aa28a39d3d0d7fa9608c630d9d0381d83f87e79cd606d085ca69870902a",
+    "configs/planning.yaml": "75baaf272d118d0c1b6a7c23d8265beb43a7d360591ebf0a471c487006597df6",
+    "configs/policy.yaml": "b880705847816d01043bcf155d2df9d0480e139b04918d6311796a1cf0c84ccc",
+    "configs/ppo.yaml": "8fb079ce4ab7b4e96aaf0fc0f7b6a88bfac22d8a09696f7c14fac9c12bfa07cb",
+    "configs/ppo_smoke_bounded.yaml": "eec370c1fb17ab59206b1f970223600722cc48a3a4277789fa26e8ce671fd824",
+    "configs/release_tests.yaml": "eaf7b373e01d8671f1c64ddce698f6fa605669f18d2b986c39e0e45a4d8caf9e",
+    "configs/scripted.yaml": "5ff50a5e95adc162246b66f221608a5c62b442a5954d33f4f38dc6dfd5406c5b",
+    "configs/trained_ppo_evaluation.yaml": "0956d1aca9029ddca6c44f1fecbef52b1fb155cada2307f981f2ec7e4e75ac85",
+    "configs/training_runtime.yaml": "9f704405fe551c7b95c9546adae452cfbe3d2f3d68f156f61d84b1bb3dc846cf",
+    "data/reference/all_metrics.csv": "66260416cf77495530b93d9a51acdd473cba576c7762abcda62206a3041989df",
+    "data/reference/annotated_release.npz": "b0a0d866c62b640737f4f035cc6739d0a54163630273699feb9b61a277da353c",
+    "data/reference/arm.json.gz": "f578337940bc91479ff636dd90d7dd1dbb801d1d1f11d98f5a212272de1a4751",
+    "data/reference/arm_measurements.npz": "d7b0077938e08ee43da7a6ab7db8fc6fc977e30eca7b9114e654a5fe7feb52c0",
+    "data/reference/baseline.json.gz": "e47e96b5d8bafa393c25dfab7d7830e1dd33740cd10863f2d505430718e48cd1",
+    "data/reference/calibration_elliptic.json.gz": "5b1868d1ef42578a741ed9c0ce7fa29385cb979b869965c3381d86ac52b6bdf5",
+    "data/reference/calibration_elliptic.npz": "6d1582eddc5b3817f8713bc0fd000fc76e79c424fe5af824bf6bcc2fa362e803",
+    "data/reference/calibration_pyramidal.json.gz": "59e1f10e84e6000ae92553dd46a350f2db594d92972b3b743e8f8abe652ee0e8",
+    "data/reference/calibration_pyramidal.npz": "b5a14b5daae4058b0fecb0b5e9f0a28ccd975c1412d7b0a3b5e38af3c8ca5ac4",
+    "data/reference/catalog.json": "e4e3968886854b9630e4d74b304ec2b234ccd468362776fbb0cffded42016d3e",
+    "data/reference/coast.json.gz": "37ba8d70ba105fab3dcea16ac2e40e9852e59b23e89bdbdbcfb316f157fccee3",
+    "data/reference/coast_measurements.npz": "d84ee2b4b976f0f9be0afae43b74f211195c0b614babbc49c88b2bec7a070eaa",
+    "data/reference/contact.json.gz": "e007f54349abf124656eb64b3485f5ea557b041de49ef5eb24f0a6476bc49c74",
+    "data/reference/contact_measurements.npz": "b6ccbf3900ec5c7bd84dc1af75e6c90ed5902c07b86550074559e8344bbee78b",
+    "data/reference/friction_offline.json.gz": "ba6a080d184d2d9178f4aab5efae4a468356ac2c72728c37a7ab2747d8c0bb2c",
+    "data/reference/ppo.json.gz": "3ba6c311e99bade0b388586ee7d36fecb1a204e69063e03716e1c020f5386b0c",
+    "data/reference/ppo_validation.json.gz": "d0b81aac89f6eaf3721dfb44b1148d82f703c7ca6aee0a5e195affbd1c12281d",
+    "data/reference/release_complete.json.gz": "637b2538c85599d5ad448b8dcbf4fcf496e5ac90302793bf7d838f3b27943eff",
+    "data/reference/release_fresh.json.gz": "b1fde9fde555b06080ef012d9091a0dc4679f3dc1d8327ae2a8a73964cc382f7",
+    "data/reference/reported.json.gz": "ef63907ff0b4358b1ff089bc0321e6e1ea43223b5042288b3605b91b708f21dc",
+    "data/reference/rotation.json.gz": "a4b6a58fd77d0b82e3eff53487475eff144e505d4cd1dcd246b1efacc881b9a3",
+    "data/reference/rotation_measurements.npz": "a0cd69e868e74281d8619355d8d1719219f718fbaf28dcb73b0b35d987a900eb",
+    "data/reference/training_history.json.gz": "4c8087565204986bc6c5e3e3c61dfe2909538c0150cd1525bd53d7d3e5ae2364",
+    "eval/__init__.py": "45e61e834adac7f40adf606585b9d12b1b1c12b948f7f7a54b91a9452f11c715",
+    "eval/metrics.py": "734a32acbab2916774844157982c08dec78c85e046d026b165c4cd8865efceda",
+    "eval/records.py": "9aa4cab98d2790fa4b894923f410cad0b1b06c5751564b61f752e2aacc08f7b2",
+    "eval/run_eval.py": "03485e2b952fdfe66cb14ad933ecde0a37d4b6039ab2a5c8ec2c7eebfdd9f9db",
+    "eval/trained_ppo.py": "bb63c0bf522e7eae6bcf14f7bf2fae45fd575f8ec7ec1149b7f802dd6728f2b2",
+    "filters.py": "e4fd7c40b30bca36279b5d7a9290b655065617b96a861556cbdd9f796bdb6ac2",
+    "friction_estimator.py": "3a6f777e6694e1042ba60b193989329c45685baa277153f16cbf3af1a37fc0ab",
+    "mppi.py": "6cddb8de76e22c1cb112773375b9a17e2ef3fff11a4b389fa4e8ebeb6731138f",
+    "n2.py": "befbec1ddb543eacc3efd702f7a73fe2b1a81484a02927893c52486f8461687a",
+    "npz_policy.py": "2517ee0956dc48fb91c15e376d477910157b5fe4790ee910cb67fdab7bb6d3b4",
+    "planning_model.py": "23cf7796bf37b8d37174500cd2a8b9bfdbba1efc1bfa3eb5ede475d09c1a7751",
+    "policies/index.json": "c3346a0c882aeafa60cb6ccfe101686fc25eb9fc69163fde8d4f81a097e617eb",
+    "policies/seed_12100/bundle.json": "a73ee02dd91f181768ac1956c3588c3afd3db5c80ca05c76207e0a624637d0c2",
+    "policies/seed_12100/policy.zip": "4a2e68ec9befdf3d4237b8f50dc7f0298d4ae028022a21e3cd22948de28832e9",
+    "policies/seed_12100/vecnormalize.pkl": "846ac651784a082d14d13959772b404ac38f4ad341e93afcc970e04c1c5d0952",
+    "policies/seed_12101/bundle.json": "91dd45779d271ccc60b74a8d08a0389d28b371c0efc07b4128adca4548dfba64",
+    "policies/seed_12101/policy.zip": "82fa6aa980a39826ceba6b6000acb0ff6d2489d65943a99d6952fdfa50e2e770",
+    "policies/seed_12101/vecnormalize.pkl": "9deb6a65394e5bb53bba92d77066e6c3d5e784b9a495ba69e138e1373c7ff68d",
+    "policies/seed_12102/bundle.json": "ed191da59d8d94b19fd4c5c7ef05c5f7b157e4326048d2c5a64bc549d638a784",
+    "policies/seed_12102/policy.zip": "1959b50db1399cd3bc1ed7ecf5e26d0a490ebb5a2f1d35916d9e094afe504748",
+    "policies/seed_12102/vecnormalize.pkl": "8b6cde7ca973017b40294e3080476dd04e647addc80e5c214aa89d9b4f2b8030",
+    "policy_bundle.py": "fb888edc312fdbb6443dccc1c222a55cd47928bb3816efb58d8128f71d680037",
+    "ppo_policy.py": "c3f03605656d3405e38a443f34d52e5115f96f5b144eac2f7efe7a53ab59f9f9",
+    "reproduce/__init__.py": "b0bef2277c82772bbfaf74ec9bb636cf85f49df9639eaf1e6a635f62d42fa65a",
+    "reproduce/__main__.py": "42b57c6e434a96beaa16281aab424ab4f9a5f72026d20a721bd6924b1d26233e",
+    "reproduce/arm.py": "23f1f5e003d31bbd077895df7bed982e52b9bec21c80bf85340d6151239f6d34",
+    "reproduce/calibration.py": "4772b6f19570d3fe1dfa8f0ed8955509af25133a0300d227a8067181d054baa2",
+    "reproduce/common.py": "9a538ffea9704b73df395b85466095eb2a68e05681391f6ed5453246fcba90ac",
+    "reproduce/contact.py": "872a570cd6595ad3390f04c50d725b77dd24cf50cf06759c9f15b45eadda3043",
+    "reproduce/figures.py": "e11d5733789228603546f33c7d1d3e242d409a3caae9f9272195fecc53c64940",
+    "reproduce/friction.py": "17a10e6bfbd66eba6bee45fb1e5033e43ad326e91030a6532b25e338cebdf17b",
+    "reproduce/physics.py": "b9f28b4b0810dac25ba90735c5cfccedfed2b2c93d0643b68f748eea79223237",
+    "reproduce/releases.py": "25a71d5c0413cae962a8fc8a23f48ca0492b1aeb35f389126b319f0453aeeffe",
+    "reproduce/render.py": "71fca1bbf25f6fc4d94daf42ca2c66f6a51a8f515d6e82d13388bbef8955ebc8",
+    "requirements-dev.txt": "b33ab2075c806932df1a0a9579132d351d936f9411125fa159ae90c3ac1b04d4",
+    "requirements-training.txt": "0cb1da9b285a629f5a475e2d1a80865df6f1677061d89bcdec46e0ac0e1d487f",
+    "requirements.txt": "103cf6380e9de8320daf88acd60f7c3fb70ecc40cd4640f3767b564db0f4bf44",
+    "rotation_filter.py": "84415f72e41a634ba3c3c4dcd163c3f72453109b1a1328b0487e09b4f966443d",
+    "run_io.py": "ac416ab7cad6d26ed7bde51981a1464bde33f575393576a3026ac0a428161597",
+    "scripted.py": "1a6242d86bb01d5d68b461e000f0bf205b1f2762958cbb5d7c0b16f6257336ed",
+    "smoke.py": "ed3d3ba11c8e9584c0ad71df3bdba9278a149b1d311cb683b3b37a7c527c55db",
+    "training/__init__.py": "5c06b67798a1ace4ea9b0987ae3ee35032f7f7943e23e005e787a72cb0b62c4c",
+    "training/bounded_policy.py": "67edcac8849fa7aee237ff7414582de851b1682c1c78ffebdd7dd7b31f0e2aa9",
+    "training/common.py": "3911cb04456ec9daf4d537bc7c71b48694c8593af13a1fb78cb7c5d3646467e3",
+    "training/feasible_reset.py": "510140573dd6989496b1d6d6172a73a54f4924365fbe38d1570c976585b85fd2",
+    "training/runtime.py": "875b650ee95982d502644ce5a63cdf366d61a2c7afa1f38591578fc03ee3844e",
+    "training/safe_vec_env.py": "1494e3f3239d4c11957a99a0f2f30d0513786358156185a5b33fed8a63e47385",
+    "training/train.py": "ec05bee024e47e893570fd3e771c7be159a596b08b8b80ccc6ceb40d896a5d0b"
+  },
+  "source_digest": "01b6ca5e41d9f28e4c7e3ee308ca3ca5fdc7b6f0622cb8d6c2bebc54d0e142f7",
+  "package_versions": {
+    "python": "3.11.18",
+    "mujoco": "3.3.2",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "gymnasium": "1.1.1",
+    "stable-baselines3": "2.6.0",
+    "torch": "2.6.0+cpu",
+    "PyYAML": "6.0.2",
+    "pytest": "8.3.5"
+  },
+  "host": {
+    "hostname_sha256": "bef9a0ab123c0575c9ed42922b85625063b2704b22f965a3787fa38fc6511635",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "machine": "x86_64",
+    "cpu_model": "12th Gen Intel(R) Core(TM) i7-12650H",
+    "nproc": 16,
+    "affinity_cpus": 16
+  },
+  "host_start": {
+    "utc_time": "2026-12-04T14:56:15+00:00",
+    "loadavg_1_5_15": [
+      3.9677734375,
+      7.86279296875,
+      6.19140625
+    ],
+    "memory": {
+      "MemTotal_kB": 16029664,
+      "MemAvailable_kB": 12412772
+    }
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": null,
+    "VECLIB_MAXIMUM_THREADS": null,
+    "PYTHONHASHSEED": null,
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "MUJOCO_GL": "egl"
+  },
+  "threads": {
+    "mppi_rollout_threads": 4,
+    "filter_rollout_threads_unused_by_coast_mode": 4,
+    "torch": {
+      "parent_torch_threads": 1,
+      "ppo_worker_torch_threads": "set to 1 by original trained_ppo.worker_init"
+    }
+  },
+  "edge_slide_v1": "/home/shure/datasets/AIMLRA_clean/v1",
+  "start_utc": "2026-12-04T14:56:15+00:00"
+}

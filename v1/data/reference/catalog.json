@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "scope": "Final reported v1 measurements and their scientific dependencies",
+  "files": {
+    "data/reference/all_metrics.csv": {
+      "sha256": "66260416cf77495530b93d9a51acdd473cba576c7762abcda62206a3041989df",
+      "bytes": 13768
+    },
+    "data/reference/annotated_release.npz": {
+      "sha256": "b0a0d866c62b640737f4f035cc6739d0a54163630273699feb9b61a277da353c",
+      "bytes": 197658
+    },
+    "data/reference/arm.json.gz": {
+      "sha256": "f578337940bc91479ff636dd90d7dd1dbb801d1d1f11d98f5a212272de1a4751",
+      "bytes": 3472
+    },
+    "data/reference/arm_measurements.npz": {
+      "sha256": "d7b0077938e08ee43da7a6ab7db8fc6fc977e30eca7b9114e654a5fe7feb52c0",
+      "bytes": 1575371
+    },
+    "data/reference/baseline.json.gz": {
+      "sha256": "e47e96b5d8bafa393c25dfab7d7830e1dd33740cd10863f2d505430718e48cd1",
+      "bytes": 3153165
+    },
+    "data/reference/calibration_elliptic.json.gz": {
+      "sha256": "5b1868d1ef42578a741ed9c0ce7fa29385cb979b869965c3381d86ac52b6bdf5",
+      "bytes": 8831
+    },
+    "data/reference/calibration_elliptic.npz": {
+      "sha256": "6d1582eddc5b3817f8713bc0fd000fc76e79c424fe5af824bf6bcc2fa362e803",
+      "bytes": 348124
+    },
+    "data/reference/calibration_pyramidal.json.gz": {
+      "sha256": "59e1f10e84e6000ae92553dd46a350f2db594d92972b3b743e8f8abe652ee0e8",
+      "bytes": 3389
+    },
+    "data/reference/calibration_pyramidal.npz": {
+      "sha256": "b5a14b5daae4058b0fecb0b5e9f0a28ccd975c1412d7b0a3b5e38af3c8ca5ac4",
+      "bytes": 369785
+    },
+    "data/reference/coast.json.gz": {
+      "sha256": "37ba8d70ba105fab3dcea16ac2e40e9852e59b23e89bdbdbcfb316f157fccee3",
+      "bytes": 28155
+    },
+    "data/reference/coast_measurements.npz": {
+      "sha256": "d84ee2b4b976f0f9be0afae43b74f211195c0b614babbc49c88b2bec7a070eaa",
+      "bytes": 1757954
+    },
+    "data/reference/contact.json.gz": {
+      "sha256": "e007f54349abf124656eb64b3485f5ea557b041de49ef5eb24f0a6476bc49c74",
+      "bytes": 527
+    },
+    "data/reference/contact_measurements.npz": {
+      "sha256": "b6ccbf3900ec5c7bd84dc1af75e6c90ed5902c07b86550074559e8344bbee78b",
+      "bytes": 1364378
+    },
+    "data/reference/friction_offline.json.gz": {
+      "sha256": "ba6a080d184d2d9178f4aab5efae4a468356ac2c72728c37a7ab2747d8c0bb2c",
+      "bytes": 5798
+    },
+    "data/reference/ppo.json.gz": {
+      "sha256": "3ba6c311e99bade0b388586ee7d36fecb1a204e69063e03716e1c020f5386b0c",
+      "bytes": 2297991
+    },
+    "data/reference/ppo_validation.json.gz": {
+      "sha256": "d0b81aac89f6eaf3721dfb44b1148d82f703c7ca6aee0a5e195affbd1c12281d",
+      "bytes": 139486
+    },
+    "data/reference/release_complete.json.gz": {
+      "sha256": "637b2538c85599d5ad448b8dcbf4fcf496e5ac90302793bf7d838f3b27943eff",
+      "bytes": 1003698
+    },
+    "data/reference/release_fresh.json.gz": {
+      "sha256": "b1fde9fde555b06080ef012d9091a0dc4679f3dc1d8327ae2a8a73964cc382f7",
+      "bytes": 1319977
+    },
+    "data/reference/reported.json.gz": {
+      "sha256": "ef63907ff0b4358b1ff089bc0321e6e1ea43223b5042288b3605b91b708f21dc",
+      "bytes": 774
+    },
+    "data/reference/rotation.json.gz": {
+      "sha256": "a4b6a58fd77d0b82e3eff53487475eff144e505d4cd1dcd246b1efacc881b9a3",
+      "bytes": 7153
+    },
+    "data/reference/rotation_measurements.npz": {
+      "sha256": "a0cd69e868e74281d8619355d8d1719219f718fbaf28dcb73b0b35d987a900eb",
+      "bytes": 11084705
+    },
+    "data/reference/training_history.json.gz": {
+      "sha256": "4c8087565204986bc6c5e3e3c61dfe2909538c0150cd1525bd53d7d3e5ae2364",
+      "bytes": 397191
+    },
+    "policies/index.json": {
+      "sha256": "c3346a0c882aeafa60cb6ccfe101686fc25eb9fc69163fde8d4f81a097e617eb",
+      "bytes": 104
+    },
+    "policies/seed_12100/bundle.json": {
+      "sha256": "a73ee02dd91f181768ac1956c3588c3afd3db5c80ca05c76207e0a624637d0c2",
+      "bytes": 1948
+    },
+    "policies/seed_12100/policy.zip": {
+      "sha256": "4a2e68ec9befdf3d4237b8f50dc7f0298d4ae028022a21e3cd22948de28832e9",
+      "bytes": 187923
+    },
+    "policies/seed_12100/vecnormalize.pkl": {
+      "sha256": "846ac651784a082d14d13959772b404ac38f4ad341e93afcc970e04c1c5d0952",
+      "bytes": 2709
+    },
+    "policies/seed_12101/bundle.json": {
+      "sha256": "91dd45779d271ccc60b74a8d08a0389d28b371c0efc07b4128adca4548dfba64",
+      "bytes": 1948
+    },
+    "policies/seed_12101/policy.zip": {
+      "sha256": "82fa6aa980a39826ceba6b6000acb0ff6d2489d65943a99d6952fdfa50e2e770",
+      "bytes": 187922
+    },
+    "policies/seed_12101/vecnormalize.pkl": {
+      "sha256": "9deb6a65394e5bb53bba92d77066e6c3d5e784b9a495ba69e138e1373c7ff68d",
+      "bytes": 2709
+    },
+    "policies/seed_12102/bundle.json": {
+      "sha256": "ed191da59d8d94b19fd4c5c7ef05c5f7b157e4326048d2c5a64bc549d638a784",
+      "bytes": 1497
+    },
+    "policies/seed_12102/policy.zip": {
+      "sha256": "1959b50db1399cd3bc1ed7ecf5e26d0a490ebb5a2f1d35916d9e094afe504748",
+      "bytes": 186654
+    },
+    "policies/seed_12102/vecnormalize.pkl": {
+      "sha256": "8b6cde7ca973017b40294e3080476dd04e647addc80e5c214aa89d9b4f2b8030",
+      "bytes": 2676
+    }
+  },
+  "expected_coverage": {
+    "baseline_cases": 1100,
+    "trained_policy_cases": 720,
+    "trained_validation_cases": 45,
+    "mechanical_release_cases": 776,
+    "friction_calibration_launches": 110,
+    "contact_validation_endpoints": 300,
+    "coast_fit_coasts": 256,
+    "coast_validation_coasts": 177,
+    "rotation_fit_inputs": 1209,
+    "rotation_fit_selected": 1202,
+    "friction_sensor_streams": 1100,
+    "reported_metric_rows": 62,
+    "reported_figures": 8
+  },
+  "comparison": {
+    "simulation_and_inference": "exact non-timing trajectory arrays and scientific metrics",
+    "runtime_measurements": "reported separately; wall-clock equality is not required",
+    "figure_regeneration": "archived scientific measurements retain the original timing samples",
+    "training_curves": "recorded completed-episode data; parent rows after resume points excluded",
+    "mechanical_releases": "replay fixed selected fixtures; launch-search history is not repeated"
+  }
+}

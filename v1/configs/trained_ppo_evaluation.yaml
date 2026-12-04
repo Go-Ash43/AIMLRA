@@ -1,0 +1,22 @@
+schema_version: 1
+policies:
+- seed: 12100
+- seed: 12101
+- seed: 12102
+controllers:
+- B3
+- B5
+- N3
+splits:
+- eval_id
+- eval_ood
+validation_seeds:
+- 2000
+- 2001
+- 2002
+- 2003
+- 2004
+workers: 4
+expected_episodes: 720
+expected_summary_rows: 18
+controller_config: configs/controller_bound.json

@@ -1,0 +1,30 @@
+schema_version: 1
+main_controllers:
+- S0
+- B1
+- B2
+- N1
+- N2
+- Oracle
+splits:
+- eval_id
+- eval_ood
+b6_per_split: 10
+sweep_controllers:
+- B1
+- B2
+- B6
+- N1
+- N2
+- Oracle
+sweep_ratios:
+- 0.5
+- 0.75
+- 1.0
+- 1.5
+- 2.0
+sweep_split: eval_id
+sweep_episodes: 20
+workers: 4
+expected_episodes: 1100
+expected_summary_rows: 44

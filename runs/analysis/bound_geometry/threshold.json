@@ -1,0 +1,254 @@
+[
+ {
+  "mu": 0.05,
+  "yaw_rad": 0.0,
+  "overhang_threshold_mm": 29.5757675170899,
+  "clearance_d_threshold_mm": 30.424232482910067,
+  "bound_slope_per_s": 1.5823074149008547
+ },
+ {
+  "mu": 0.05,
+  "yaw_rad": 0.05,
+  "overhang_threshold_mm": 31.00024911669008,
+  "clearance_d_threshold_mm": 30.424141585128275,
+  "bound_slope_per_s": 1.5823074149008547
+ },
+ {
+  "mu": 0.05,
+  "yaw_rad": 0.1,
+  "overhang_threshold_mm": 32.27105080278714,
+  "clearance_d_threshold_mm": 30.424201613299264,
+  "bound_slope_per_s": 1.5823074149008547
+ },
+ {
+  "mu": 0.05,
+  "yaw_rad": 0.2,
+  "overhang_threshold_mm": 34.33988552651102,
+  "clearance_d_threshold_mm": 30.424189067815348,
+  "bound_slope_per_s": 1.5823074149008547
+ },
+ {
+  "mu": 0.05,
+  "yaw_rad": 0.3,
+  "overhang_threshold_mm": 35.76162917244985,
+  "clearance_d_threshold_mm": 30.424166374926656,
+  "bound_slope_per_s": 1.5823074149008547
+ },
+ {
+  "mu": 0.05,
+  "yaw_rad": 0.4,
+  "overhang_threshold_mm": 36.522011202391845,
+  "clearance_d_threshold_mm": 30.42419870704083,
+  "bound_slope_per_s": 1.5823074149008547
+ },
+ {
+  "mu": 0.06,
+  "yaw_rad": 0.0,
+  "overhang_threshold_mm": 32.227363586425525,
+  "clearance_d_threshold_mm": 27.772636413574443,
+  "bound_slope_per_s": 1.8449052227890173
+ },
+ {
+  "mu": 0.06,
+  "yaw_rad": 0.05,
+  "overhang_threshold_mm": 33.651749818594425,
+  "clearance_d_threshold_mm": 27.772640883223932,
+  "bound_slope_per_s": 1.8449052227890173
+ },
+ {
+  "mu": 0.06,
+  "yaw_rad": 0.1,
+  "overhang_threshold_mm": 34.922646872122876,
+  "clearance_d_threshold_mm": 27.772605543963525,
+  "bound_slope_per_s": 1.8449052227890173
+ },
+ {
+  "mu": 0.06,
+  "yaw_rad": 0.2,
+  "overhang_threshold_mm": 36.99138622841558,
+  "clearance_d_threshold_mm": 27.772688365910785,
+  "bound_slope_per_s": 1.8449052227890173
+ },
+ {
+  "mu": 0.06,
+  "yaw_rad": 0.3,
+  "overhang_threshold_mm": 38.41312987435386,
+  "clearance_d_threshold_mm": 27.772665673022647,
+  "bound_slope_per_s": 1.8449052227890173
+ },
+ {
+  "mu": 0.06,
+  "yaw_rad": 0.4,
+  "overhang_threshold_mm": 39.17351190429641,
+  "clearance_d_threshold_mm": 27.772698005136263,
+  "bound_slope_per_s": 1.8449052227890173
+ },
+ {
+  "mu": 0.08,
+  "yaw_rad": 0.0,
+  "overhang_threshold_mm": 35.541763305664055,
+  "clearance_d_threshold_mm": 24.458236694335916,
+  "bound_slope_per_s": 2.3278047724224202
+ },
+ {
+  "mu": 0.08,
+  "yaw_rad": 0.05,
+  "overhang_threshold_mm": 36.966149537832614,
+  "clearance_d_threshold_mm": 24.45824116398574,
+  "bound_slope_per_s": 2.3278047724224202
+ },
+ {
+  "mu": 0.08,
+  "yaw_rad": 0.1,
+  "overhang_threshold_mm": 38.23704659136118,
+  "clearance_d_threshold_mm": 24.458205824725223,
+  "bound_slope_per_s": 2.3278047724224202
+ },
+ {
+  "mu": 0.08,
+  "yaw_rad": 0.2,
+  "overhang_threshold_mm": 40.30588131508539,
+  "clearance_d_threshold_mm": 24.458193279240973,
+  "bound_slope_per_s": 2.3278047724224202
+ },
+ {
+  "mu": 0.08,
+  "yaw_rad": 0.3,
+  "overhang_threshold_mm": 41.72752959359238,
+  "clearance_d_threshold_mm": 24.45826595378412,
+  "bound_slope_per_s": 2.3278047724224202
+ },
+ {
+  "mu": 0.08,
+  "yaw_rad": 0.4,
+  "overhang_threshold_mm": 42.48800699096611,
+  "clearance_d_threshold_mm": 24.458202918466565,
+  "bound_slope_per_s": 2.3278047724224202
+ },
+ {
+  "mu": 0.1,
+  "yaw_rad": 0.0,
+  "overhang_threshold_mm": 37.53046035766583,
+  "clearance_d_threshold_mm": 22.46953964233414,
+  "bound_slope_per_s": 2.7614933597620017
+ },
+ {
+  "mu": 0.1,
+  "yaw_rad": 0.05,
+  "overhang_threshold_mm": 38.95484658983462,
+  "clearance_d_threshold_mm": 22.469544111983744,
+  "bound_slope_per_s": 2.7614933597620017
+ },
+ {
+  "mu": 0.1,
+  "yaw_rad": 0.1,
+  "overhang_threshold_mm": 40.22564827593178,
+  "clearance_d_threshold_mm": 22.469604140154622,
+  "bound_slope_per_s": 2.7614933597620017
+ },
+ {
+  "mu": 0.1,
+  "yaw_rad": 0.2,
+  "overhang_threshold_mm": 42.294482999655656,
+  "clearance_d_threshold_mm": 22.469591594670707,
+  "bound_slope_per_s": 2.7614933597620017
+ },
+ {
+  "mu": 0.1,
+  "yaw_rad": 0.3,
+  "overhang_threshold_mm": 43.71622664559438,
+  "clearance_d_threshold_mm": 22.469568901782125,
+  "bound_slope_per_s": 2.7614933597620017
+ },
+ {
+  "mu": 0.1,
+  "yaw_rad": 0.4,
+  "overhang_threshold_mm": 44.476608675536376,
+  "clearance_d_threshold_mm": 22.469601233896185,
+  "bound_slope_per_s": 2.7614933597620017
+ },
+ {
+  "mu": 0.2,
+  "yaw_rad": 0.0,
+  "overhang_threshold_mm": 41.5077590942382,
+  "clearance_d_threshold_mm": 18.492240905761765,
+  "bound_slope_per_s": 4.401599525919897
+ },
+ {
+  "mu": 0.2,
+  "yaw_rad": 0.05,
+  "overhang_threshold_mm": 42.93214532640677,
+  "clearance_d_threshold_mm": 18.49224537541159,
+  "bound_slope_per_s": 4.401599525919897
+ },
+ {
+  "mu": 0.2,
+  "yaw_rad": 0.1,
+  "overhang_threshold_mm": 44.202947012503714,
+  "clearance_d_threshold_mm": 18.492305403582687,
+  "bound_slope_per_s": 4.401599525919897
+ },
+ {
+  "mu": 0.2,
+  "yaw_rad": 0.2,
+  "overhang_threshold_mm": 46.271781736227815,
+  "clearance_d_threshold_mm": 18.49229285809855,
+  "bound_slope_per_s": 4.401599525919897
+ },
+ {
+  "mu": 0.2,
+  "yaw_rad": 0.3,
+  "overhang_threshold_mm": 47.693525382166314,
+  "clearance_d_threshold_mm": 18.49227016521019,
+  "bound_slope_per_s": 4.401599525919897
+ },
+ {
+  "mu": 0.2,
+  "yaw_rad": 0.4,
+  "overhang_threshold_mm": 48.45390741210864,
+  "clearance_d_threshold_mm": 18.49230249732392,
+  "bound_slope_per_s": 4.401599525919897
+ },
+ {
+  "mu": 0.35,
+  "yaw_rad": 0.0,
+  "overhang_threshold_mm": 43.21226119995125,
+  "clearance_d_threshold_mm": 16.787738800048718,
+  "bound_slope_per_s": 5.904518932324298
+ },
+ {
+  "mu": 0.35,
+  "yaw_rad": 0.05,
+  "overhang_threshold_mm": 44.63664743211959,
+  "clearance_d_threshold_mm": 16.787743269698765,
+  "bound_slope_per_s": 5.904518932324298
+ },
+ {
+  "mu": 0.35,
+  "yaw_rad": 0.1,
+  "overhang_threshold_mm": 45.90754448564838,
+  "clearance_d_threshold_mm": 16.787707930438025,
+  "bound_slope_per_s": 5.904518932324298
+ },
+ {
+  "mu": 0.35,
+  "yaw_rad": 0.2,
+  "overhang_threshold_mm": 47.976379209372475,
+  "clearance_d_threshold_mm": 16.787695384953885,
+  "bound_slope_per_s": 5.904518932324298
+ },
+ {
+  "mu": 0.35,
+  "yaw_rad": 0.3,
+  "overhang_threshold_mm": 49.39812285531109,
+  "clearance_d_threshold_mm": 16.787672692065417,
+  "bound_slope_per_s": 5.904518932324298
+ },
+ {
+  "mu": 0.35,
+  "yaw_rad": 0.4,
+  "overhang_threshold_mm": 50.15850488525331,
+  "clearance_d_threshold_mm": 16.787705024179367,
+  "bound_slope_per_s": 5.904518932324298
+ }
+]

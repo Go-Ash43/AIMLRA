@@ -1,0 +1,13 @@
+{
+  "controller_bound_model": "whole_coast_rotation_budget_v1",
+  "controller_coast_parameters": {
+    "eps": 0.00029,
+    "tau_h": 0.00973821623162252,
+    "k": 1.5,
+    "tau_eff": 0.07765004408671983,
+    "g": 9.81
+  },
+  "model_adopted": true,
+  "candidate": "data/calibration/rotation_envelope.json",
+  "candidate_sha256": "6f66ed034b0079009e46f3f1ab56dbab241db869feec6491bcf5927b8ee3c669"
+}

@@ -1,0 +1,35 @@
+contact_range: 0.02
+distance_alpha: 5.0
+velocity_floor: 0.02
+nominal_pair_mu: 0.35
+rollout_threads: 4
+sampling:
+  samples: 25
+  lateral_span: 0.1
+  nominal_fraction_grid:
+  - 1.0
+  - 0.75
+  - 0.5
+  - 0.25
+  - 0.0
+rest:
+  pair_mu_lower_bound: 0.05
+  maximum_seconds: 2.0
+  rest_speed: 0.01
+  rest_hold_seconds: 0.08
+  retreat_speed: 0.2
+  retreat_seconds: 0.2
+validation:
+  controllers:
+  - scripted
+  - mppi
+  modes:
+  - distance
+  - coast
+  - sampling
+  - rest
+  - oracle
+  maximum_oracle_post_touch_falls: 1
+  minimum_oracle_touching_cases: 15
+  minimum_oracle_separated_cases: 5
+  separation_gap: 0.002

@@ -1,0 +1,18 @@
+run,declared,completed,missing_trajectories,execution_errors,successes,falls,timeouts,link_collisions,coverage_passed,source_hashes_unchanged,extension_hashes_unchanged,wall_seconds
+runs/main/mppi_adaptive,80,80,0,0,15,0,65,0,True,True,True,495.7305095399988
+runs/main/mppi_fixed005,80,80,0,0,15,0,65,0,True,True,True,493.79670164600066
+runs/main/ppo_adaptive,240,240,0,0,54,11,175,0,True,True,True,171.66234997100037
+runs/main/ppo_fixed005,240,240,0,0,54,11,175,0,True,True,True,168.22956821200023
+runs/sweep/mppi_mu0p060,80,80,0,0,47,0,33,0,True,True,True,284.8382140320009
+runs/sweep/mppi_mu0p080,80,80,0,0,78,0,2,0,True,True,True,157.73137411000062
+runs/sweep/mppi_mu0p100,80,80,0,0,76,1,3,0,True,True,True,151.26362392100054
+runs/sweep/mppi_mu0p200,80,80,0,0,53,8,17,2,True,True,True,178.30144324499997
+runs/sweep/ppo_mu0p060,240,240,0,0,74,7,159,0,True,True,True,252.8708966260001
+runs/sweep/ppo_mu0p080,240,240,0,0,92,1,147,0,True,True,True,233.80880027899912
+runs/sweep/ppo_mu0p100,240,240,0,0,95,3,142,0,True,True,True,273.5672862020001
+runs/sweep/ppo_mu0p200,240,240,0,0,115,16,109,0,True,True,True,256.0777506880004
+runs/timing/mppi_adaptive,20,20,0,0,6,0,14,0,True,True,True,131.71572825400108
+runs/timing/mppi_fixed005,20,20,0,0,6,0,14,0,True,True,True,125.31681493399992
+runs/timing/ppo_adaptive,60,60,0,0,14,2,44,0,True,True,True,87.83469834000061
+runs/timing/ppo_fixed005,60,60,0,0,14,2,44,0,True,True,True,87.09625890499956
+runs/b3/ppo_B3,240,240,0,0,134,20,86,0,True,checked by original runner,original v1 runner,56.92003781600033

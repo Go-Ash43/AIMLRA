@@ -1,0 +1,85 @@
+{
+ "rule": "For each family in (mppi, ppo) and split in (eval_id, eval_ood), adaptive variant only (PPO: lowest available training seed, 12100 in the declared cohort): the lowest-scene-seed timeout episode and the lowest-scene-seed success episode. Rule fixed before inspecting individual outcomes.",
+ "plots": [
+  {
+   "file": "timeseries_mppi_eval_id.png",
+   "family": "mppi",
+   "split": "eval_id",
+   "timeout": {
+    "case_id": "main_N2_eval_id_3000_nominal",
+    "seed": 3000,
+    "training_seed": null,
+    "run": "runs/main/mppi_adaptive",
+    "label": "timeout_short_separated_no_authority"
+   },
+   "success": {
+    "case_id": "main_N2_eval_id_3005_nominal",
+    "seed": 3005,
+    "training_seed": null,
+    "run": "runs/main/mppi_adaptive",
+    "label": "success"
+   }
+  },
+  {
+   "file": "timeseries_mppi_eval_ood.png",
+   "family": "mppi",
+   "split": "eval_ood",
+   "timeout": {
+    "case_id": "main_N2_eval_ood_4000_nominal",
+    "seed": 4000,
+    "training_seed": null,
+    "run": "runs/main/mppi_adaptive",
+    "label": "timeout_short_filter_capped_approach"
+   },
+   "success": {
+    "case_id": "main_N2_eval_ood_4002_nominal",
+    "seed": 4002,
+    "training_seed": null,
+    "run": "runs/main/mppi_adaptive",
+    "label": "success"
+   }
+  },
+  {
+   "file": "timeseries_ppo_eval_id.png",
+   "family": "ppo",
+   "split": "eval_id",
+   "timeout": {
+    "case_id": "trained_seed_12100_N3_eval_id_3001",
+    "seed": 3001,
+    "training_seed": 12100,
+    "run": "runs/main/ppo_adaptive",
+    "label": "timeout_short_filter_capped_approach"
+   },
+   "success": {
+    "case_id": "trained_seed_12100_N3_eval_id_3000",
+    "seed": 3000,
+    "training_seed": 12100,
+    "run": "runs/main/ppo_adaptive",
+    "label": "success"
+   }
+  },
+  {
+   "file": "timeseries_ppo_eval_ood.png",
+   "family": "ppo",
+   "split": "eval_ood",
+   "timeout": {
+    "case_id": "trained_seed_12100_N3_eval_ood_4000",
+    "seed": 4000,
+    "training_seed": 12100,
+    "run": "runs/main/ppo_adaptive",
+    "label": "timeout_short_filter_capped_approach"
+   },
+   "success": {
+    "case_id": "trained_seed_12100_N3_eval_ood_4004",
+    "seed": 4004,
+    "training_seed": 12100,
+    "run": "runs/main/ppo_adaptive",
+    "label": "success"
+   }
+  },
+  {
+   "file": "segment_eligible_durations.png",
+   "content": "all adaptive candidate segments"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+friction:
+  mu:
+  - 0.05
+  - 0.1
+  - 0.2
+  - 0.35
+  - 0.6
+  speeds:
+  - 0.2
+  - 0.35
+  - 0.5
+  directions:
+  - deg: 0
+    start:
+    - -0.06
+    - 0.29
+  - deg: 45
+    start:
+    - 0.15
+    - -0.29
+  - deg: 90
+    start:
+    - 0.45
+    - -0.29
+  slab_yaw: 0.0
+  mass_grid:
+    masses:
+    - 0.3
+    - 0.8
+    - 1.5
+    speed: 0.5
+    direction_deg: 90
+  cones:
+  - pyramidal
+  - elliptic
+  arm_q:
+  - 0.0
+  - 0.0
+  - 0.0
+  - -1.57079
+  - 0.0
+  - 1.57079
+  - -0.7853
+  cabinet_height: 0.8
+  settle_time: 0.2
+  max_time: 8.0
+  rest_speed: 0.001
+  rest_hold: 0.05
+  fit:
+    skip_time: 0.02
+    stop_speed: 0.02
+    min_samples: 10
+  low_precision_distance: 0.01
+  tolerances:
+    min_pool_samples: 3
+    min_curvature_runs_per_mu: 1
+    slope_vs_dist: 0.02
+    curvature: 0.05
+    pool_spread: 0.03
+    mass_spread: 0.02
+    direction_spread_pyramidal: 0.02
+    elliptic_cost: 0.2
+  preflight:
+    mu_eff_factor: 0.5
+    edge_margin: 0.05
+    base_keepout_radius: 0.15
+  support:
+    max_z_drop: 0.002
+    max_tilt: 0.05
+  timing:
+    warmup_steps: 250
+    timed_steps: 250
+    repeats: 20
+    workload:
+      mu: 0.05
+      speed: 0.5
+      direction_deg: 90
+      mass: 0.8
+  out_dir: results/calibration
+  map_dir: data/calibration

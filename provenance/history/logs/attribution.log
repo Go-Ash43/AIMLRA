@@ -1,0 +1,12 @@
+seed=12100  ID                         n= 50 fall+ 1 fall- 0 succ- 21 succ+ 1 other 0
+seed=12100  OOD                        n= 30 fall+ 0 fall- 4 succ- 1 succ+ 11 other 0
+seed=12100  ID+OOD descriptive total   n= 80 fall+ 1 fall- 4 succ- 22 succ+ 12 other 0
+seed=12101  ID                         n= 50 fall+ 0 fall- 0 succ- 19 succ+ 2 other 0
+seed=12101  OOD                        n= 30 fall+ 0 fall- 6 succ- 6 succ+ 2 other 0
+seed=12101  ID+OOD descriptive total   n= 80 fall+ 0 fall- 6 succ- 25 succ+ 4 other 0
+seed=12102  ID                         n= 50 fall+ 7 fall- 0 succ- 30 succ+ 0 other 0
+seed=12102  OOD                        n= 30 fall+ 2 fall- 9 succ- 11 succ+ 0 other 0
+seed=12102  ID+OOD descriptive total   n= 80 fall+ 9 fall- 9 succ- 41 succ+ 0 other 0
+reference check (B3): passed=True 240/240
+/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/analysis/attribution/fall_introduced_seed_12100.png
+/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/analysis/attribution/fall_introduced_seed_12102.png

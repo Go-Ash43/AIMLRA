@@ -1,0 +1,1607 @@
+{
+ "note": "Offline replay of the unchanged FrictionEstimator on recorded observation_t/velocity/contact. For adaptive runs it must equal the live diagnostic log; for fixed runs it is counterfactual.",
+ "adaptive_cases_checked": 320,
+ "all_match": true,
+ "cases": [
+  {
+   "case_id": "main_N2_eval_id_3000_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3001_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3002_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3003_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3004_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3005_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3006_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3007_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3008_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3009_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3010_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3011_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3012_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3013_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3014_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3015_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3016_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3017_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3018_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3019_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3020_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3021_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3022_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3023_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3024_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3025_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3026_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3027_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3028_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3029_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3030_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3031_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3032_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3033_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3034_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3035_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3036_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3037_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3038_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3039_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3040_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3041_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3042_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3043_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3044_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3045_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3046_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3047_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3048_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_id_3049_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4000_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4001_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4002_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4003_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4004_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4005_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4006_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4007_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4008_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4009_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4010_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4011_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4012_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4013_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4014_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4015_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4016_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4017_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4018_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4019_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4020_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4021_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4022_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4023_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4024_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4025_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4026_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4027_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4028_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "main_N2_eval_ood_4029_nominal",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3000",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3001",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3002",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3003",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3004",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3005",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3006",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3007",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3008",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3009",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3010",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3011",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3012",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3013",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3014",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3015",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3016",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3017",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3018",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3019",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3020",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3021",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3022",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3023",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3024",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3025",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3026",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3027",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3028",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3029",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3030",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3031",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3032",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3033",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3034",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3035",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3036",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3037",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3038",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3039",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3040",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3041",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3042",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3043",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3044",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3045",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3046",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3047",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3048",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_id_3049",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4000",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4001",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4002",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4003",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4004",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4005",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4006",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4007",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4008",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4009",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4010",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4011",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4012",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4013",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4014",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4015",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4016",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4017",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4018",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4019",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4020",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4021",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4022",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4023",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4024",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4025",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4026",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4027",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4028",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12100_N3_eval_ood_4029",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3000",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3001",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3002",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3003",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3004",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3005",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3006",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3007",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3008",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3009",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3010",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3011",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3012",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3013",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3014",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3015",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3016",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3017",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3018",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3019",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3020",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3021",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3022",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3023",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3024",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3025",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3026",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3027",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3028",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3029",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3030",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3031",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3032",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3033",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3034",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3035",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3036",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3037",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3038",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3039",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3040",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3041",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3042",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3043",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3044",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3045",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3046",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3047",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3048",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_id_3049",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4000",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4001",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4002",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4003",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4004",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4005",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4006",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4007",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4008",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4009",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4010",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4011",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4012",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4013",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4014",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4015",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4016",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4017",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4018",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4019",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4020",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4021",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4022",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4023",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4024",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4025",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4026",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4027",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4028",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12101_N3_eval_ood_4029",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3000",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3001",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3002",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3003",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3004",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3005",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3006",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3007",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3008",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3009",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3010",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3011",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3012",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3013",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3014",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3015",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3016",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3017",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3018",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3019",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3020",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3021",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3022",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3023",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3024",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3025",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3026",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3027",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3028",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3029",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3030",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3031",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3032",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3033",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3034",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3035",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3036",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3037",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3038",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3039",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3040",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3041",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3042",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3043",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3044",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3045",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3046",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3047",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3048",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_id_3049",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4000",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4001",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4002",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4003",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4004",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4005",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4006",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4007",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4008",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4009",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4010",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4011",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4012",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4013",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4014",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4015",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4016",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4017",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4018",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4019",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4020",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4021",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4022",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4023",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4024",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4025",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4026",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4027",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4028",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  },
+  {
+   "case_id": "trained_seed_12102_N3_eval_ood_4029",
+   "variant": "adaptive",
+   "replay_matches_live": true
+  }
+ ]
+}

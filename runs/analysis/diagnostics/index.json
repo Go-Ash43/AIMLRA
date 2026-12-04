@@ -1,0 +1,28 @@
+{
+ "runs": [
+  "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/mppi_adaptive",
+  "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/mppi_fixed005",
+  "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/ppo_adaptive",
+  "/home/shure/datasets/AIMLRA_v1_extension_20261204_195800/runs/main/ppo_fixed005"
+ ],
+ "cases": 640,
+ "cases_with_diag": 640,
+ "cases_with_diag_error_file": 0,
+ "cases_missing_npz": 0,
+ "outputs": [
+  "episodes.csv",
+  "label_rules.json",
+  "plots/segment_eligible_durations.png",
+  "plots/selection.json",
+  "plots/timeseries_mppi_eval_id.png",
+  "plots/timeseries_mppi_eval_ood.png",
+  "plots/timeseries_ppo_eval_id.png",
+  "plots/timeseries_ppo_eval_ood.png",
+  "progress_summary.csv",
+  "progress_summary.json",
+  "rejection_summary.csv",
+  "rejection_summary.json",
+  "segments.csv",
+  "shadow_replay_check.json"
+ ]
+}

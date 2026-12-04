@@ -1,0 +1,33 @@
+{
+  "start_utc": "2026-12-04T15:17:14+00:00",
+  "end_utc": "2026-12-04T15:21:31+00:00",
+  "wall_seconds": 256.0777506880004,
+  "host_start": {
+    "utc_time": "2026-12-04T15:17:14+00:00",
+    "loadavg_1_5_15": [
+      7.587890625,
+      7.41015625,
+      5.79541015625
+    ],
+    "memory": {
+      "MemTotal_kB": 16029664,
+      "MemAvailable_kB": 11474320
+    }
+  },
+  "host_end": {
+    "utc_time": "2026-12-04T15:21:31+00:00",
+    "loadavg_1_5_15": [
+      12.9658203125,
+      11.0234375,
+      7.69970703125
+    ],
+    "memory": {
+      "MemTotal_kB": 16029664,
+      "MemAvailable_kB": 10243848
+    }
+  },
+  "source_hashes_unchanged": true,
+  "extension_hashes_unchanged": true,
+  "episodes": 240,
+  "errors": 0
+}

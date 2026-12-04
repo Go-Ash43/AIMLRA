@@ -1,0 +1,3 @@
+reset_contract: nominal_geometry_runtime_reset_v1
+worker_timeout_seconds: 60.0
+worker_close_seconds: 3.0

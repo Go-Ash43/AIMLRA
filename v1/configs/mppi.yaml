@@ -1,0 +1,31 @@
+schema_version: 1
+planning_config: configs/planning.yaml
+horizon: 25
+samples: 128
+rollout_threads: 4
+temperature: 0.15
+noise_std:
+- 0.14
+- 0.025
+noise_correlation: 0.8
+initial_speed: 0.2
+initial_lateral_gain: 1.0
+cost:
+  band: 1000.0
+  edge: 20000.0
+  effort: 0.05
+  contact: 2.0
+  alignment: 5.0
+  speed: 2.0
+  terminal_multiplier: 4.0
+  fall: 1000.0
+validation:
+  split: val
+  episodes: 20
+  nominal_mu_range:
+  - 0.25
+  - 0.45
+  success_fraction_strictly_above: 0.5
+  mean_plan_ms_max: 60.0
+  p95_plan_ms_max: 60.0
+  warmup_calls: 1

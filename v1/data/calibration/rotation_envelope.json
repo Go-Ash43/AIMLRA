@@ -1,0 +1,13 @@
+{
+  "parameters": {
+    "eps": 0.00029,
+    "tau_h": 0.00973821623162252,
+    "k": 1.5,
+    "g": 9.81,
+    "com_offset_abs": 0.03,
+    "maximum_tilt": 0.05,
+    "maximum_spin": 0.5,
+    "roll_speed_cap": 3.8968300887046166,
+    "theta_budget": 0.20386731628350957
+  }
+}

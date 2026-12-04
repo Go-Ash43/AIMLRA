@@ -1,0 +1,10 @@
+placeholder:
+  policy_seed: 312100
+  history_length: 0
+  net_arch:
+  - 64
+  - 64
+  n_steps: 8
+  batch_size: 8
+  log_std_init: -2.302585092994046
+  normalization_clip: 10.0
