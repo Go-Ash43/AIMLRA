@@ -1,0 +1,18 @@
+{
+  "report": "PROJECT_REPORT.md",
+  "report_words": 6877,
+  "calendar_dates_in_report": false,
+  "gif_files": 12,
+  "matched_comparisons": 6,
+  "displayed_replays": 12,
+  "distinct_cases": 11,
+  "verified_scientific_arrays": 732,
+  "all_media_hashes_pass": true,
+  "all_markdown_links_resolve": true,
+  "extension_tests_passed": 70,
+  "original_focused_tests_passed": 40,
+  "source_freeze_matches": true,
+  "total_gif_bytes": 41063014,
+  "largest_gif_bytes": 5642931,
+  "modal_used": false
+}

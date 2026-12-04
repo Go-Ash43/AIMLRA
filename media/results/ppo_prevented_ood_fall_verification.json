@@ -1,0 +1,69 @@
+{
+  "group": {
+    "name": "ppo_prevented_ood_fall",
+    "title": "Matched PPO: fall prevented, placement unfinished",
+    "split": "eval_ood",
+    "scene_seed": 4002,
+    "training_seed": 12100,
+    "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+    "ordered_outcomes": [
+      "fall",
+      "timeout"
+    ],
+    "eligible_pairs": 3,
+    "cases": [
+      {
+        "run": "runs/b3/ppo_B3",
+        "case_id": "trained_seed_12100_B3_eval_ood_4002",
+        "label": "PPO B3 / policy 12100",
+        "event": "fall"
+      },
+      {
+        "run": "runs/main/ppo_adaptive",
+        "case_id": "trained_seed_12100_N3_eval_ood_4002",
+        "label": "PPO N3 / policy 12100",
+        "event": "timeout"
+      }
+    ]
+  },
+  "verification": [
+    {
+      "case_id": "trained_seed_12100_B3_eval_ood_4002",
+      "event": "fall",
+      "steps": 22,
+      "scientific_arrays_verified": 59,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "2b594a15dbb4187df690a1ad9384c93f5715838488f670ceabf3ef29bc6e1500",
+      "timing_compared": false
+    },
+    {
+      "case_id": "trained_seed_12100_N3_eval_ood_4002",
+      "event": "timeout",
+      "steps": 200,
+      "scientific_arrays_verified": 59,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "3d13bbcf271e920f6abbf29cc89c19a224251b0ca7a4fcd9cb65b1e98dbc4461",
+      "timing_compared": false
+    }
+  ],
+  "gifs": [
+    {
+      "file": "ppo_prevented_ood_fall_3d.gif",
+      "frames": 101,
+      "bytes": 5642931,
+      "duration_ms": 9000,
+      "sha256": "95a1bbfabe52a6cad1bf8fd074c79bd35520c010a2580264ff90f83e65c76bf3"
+    },
+    {
+      "file": "ppo_prevented_ood_fall_planar.gif",
+      "frames": 101,
+      "bytes": 2749477,
+      "duration_ms": 9000,
+      "sha256": "517d9bfebd9d6094258685eaa87d2e562b50887e598c5ddc5cdd5486e3aa3b73"
+    }
+  ],
+  "source_freeze": "ext_v5_report_media.json",
+  "scientific_tolerance": "exact row values and trajectory array digests; timing excluded",
+  "replay_count": 2,
+  "representative_only": true
+}

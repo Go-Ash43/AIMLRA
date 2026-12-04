@@ -1,0 +1,69 @@
+{
+  "group": {
+    "name": "mppi_ood_fall",
+    "title": "OOD friction sensitivity: success and fall",
+    "split": "eval_ood",
+    "scene_seed": 4002,
+    "training_seed": null,
+    "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+    "ordered_outcomes": [
+      "success",
+      "fall"
+    ],
+    "eligible_pairs": 6,
+    "cases": [
+      {
+        "run": "runs/sweep/mppi_mu0p080",
+        "case_id": "main_N2_eval_ood_4002_nominal",
+        "label": "MPPI fixed mu=0.08",
+        "event": "success"
+      },
+      {
+        "run": "runs/sweep/mppi_mu0p200",
+        "case_id": "main_N2_eval_ood_4002_nominal",
+        "label": "MPPI fixed mu=0.20",
+        "event": "fall"
+      }
+    ]
+  },
+  "verification": [
+    {
+      "case_id": "main_N2_eval_ood_4002_nominal",
+      "event": "success",
+      "steps": 47,
+      "scientific_arrays_verified": 63,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "1f36cd2f18567cb51879d6b44b14b6e877df891a38e7d226c3ef8b0ff4841ff7",
+      "timing_compared": false
+    },
+    {
+      "case_id": "main_N2_eval_ood_4002_nominal",
+      "event": "fall",
+      "steps": 20,
+      "scientific_arrays_verified": 63,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "cc56c5c0948aeb9c4947233654f14c5c6a2530f6c777835ce5582e7a91205c32",
+      "timing_compared": false
+    }
+  ],
+  "gifs": [
+    {
+      "file": "mppi_ood_fall_3d.gif",
+      "frames": 25,
+      "bytes": 1358835,
+      "duration_ms": 2880,
+      "sha256": "1721d67f128433a891bd726aa9163cb0ed36551da9690dcff3d5ac4d9d831ec4"
+    },
+    {
+      "file": "mppi_ood_fall_planar.gif",
+      "frames": 25,
+      "bytes": 640914,
+      "duration_ms": 2880,
+      "sha256": "5d42ccbba1b90046c9a9ce1868e236e90e27edf43cec28a28e8578a9e5180912"
+    }
+  ],
+  "source_freeze": "ext_v5_report_media.json",
+  "scientific_tolerance": "exact row values and trajectory array digests; timing excluded",
+  "replay_count": 2,
+  "representative_only": true
+}

@@ -1,0 +1,69 @@
+{
+  "group": {
+    "name": "ppo_introduced_id_fall",
+    "title": "Matched PPO: a fall introduced under N3",
+    "split": "eval_id",
+    "scene_seed": 3021,
+    "training_seed": 12102,
+    "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+    "ordered_outcomes": [
+      "success",
+      "fall"
+    ],
+    "eligible_pairs": 7,
+    "cases": [
+      {
+        "run": "runs/b3/ppo_B3",
+        "case_id": "trained_seed_12102_B3_eval_id_3021",
+        "label": "PPO B3 / policy 12102",
+        "event": "success"
+      },
+      {
+        "run": "runs/main/ppo_adaptive",
+        "case_id": "trained_seed_12102_N3_eval_id_3021",
+        "label": "PPO N3 / policy 12102",
+        "event": "fall"
+      }
+    ]
+  },
+  "verification": [
+    {
+      "case_id": "trained_seed_12102_B3_eval_id_3021",
+      "event": "success",
+      "steps": 22,
+      "scientific_arrays_verified": 59,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "5bca44beab0aa7e28eee1b5330f8c393c20e1f415987cb5af19f151c67ab7daf",
+      "timing_compared": false
+    },
+    {
+      "case_id": "trained_seed_12102_N3_eval_id_3021",
+      "event": "fall",
+      "steps": 147,
+      "scientific_arrays_verified": 59,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "35def2ff73b2b1e7a7d86732b674748fe1d30ac3c5d7a0f3eb1ffddec90c8d26",
+      "timing_compared": false
+    }
+  ],
+  "gifs": [
+    {
+      "file": "ppo_introduced_id_fall_3d.gif",
+      "frames": 75,
+      "bytes": 4093664,
+      "duration_ms": 6880,
+      "sha256": "f5db83fa6c32eae56963f5a17f5ee2fe007c46100dd79d06053cb4dfed36eff5"
+    },
+    {
+      "file": "ppo_introduced_id_fall_planar.gif",
+      "frames": 75,
+      "bytes": 1989069,
+      "duration_ms": 6880,
+      "sha256": "7b8cdac0889d245b0145c123b19e7c267fde0394bc7c2453e8f74c297777ba91"
+    }
+  ],
+  "source_freeze": "ext_v5_report_media.json",
+  "scientific_tolerance": "exact row values and trajectory array digests; timing excluded",
+  "replay_count": 2,
+  "representative_only": true
+}

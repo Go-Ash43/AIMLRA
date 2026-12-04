@@ -1,0 +1,69 @@
+{
+  "group": {
+    "name": "mppi_sensitivity_completion",
+    "title": "Declared friction sensitivity: timeout to success",
+    "split": "eval_id",
+    "scene_seed": 3000,
+    "training_seed": null,
+    "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+    "ordered_outcomes": [
+      "timeout",
+      "success"
+    ],
+    "eligible_pairs": 40,
+    "cases": [
+      {
+        "run": "runs/main/mppi_adaptive",
+        "case_id": "main_N2_eval_id_3000_nominal",
+        "label": "MPPI adaptive N2",
+        "event": "timeout"
+      },
+      {
+        "run": "runs/sweep/mppi_mu0p080",
+        "case_id": "main_N2_eval_id_3000_nominal",
+        "label": "MPPI fixed mu=0.08",
+        "event": "success"
+      }
+    ]
+  },
+  "verification": [
+    {
+      "case_id": "main_N2_eval_id_3000_nominal",
+      "event": "timeout",
+      "steps": 200,
+      "scientific_arrays_verified": 63,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "2b93b400f5d8aa032a3bcccd3e2a937859d3cad8ff3cbf7faaf01f4660ce0241",
+      "timing_compared": false
+    },
+    {
+      "case_id": "main_N2_eval_id_3000_nominal",
+      "event": "success",
+      "steps": 41,
+      "scientific_arrays_verified": 63,
+      "scientific_rows_exact": true,
+      "recorded_npz_sha256": "c8ee0233c91377dd1ca10b8e8b5c33591ccffb28a08be68c3981e38651780f13",
+      "timing_compared": false
+    }
+  ],
+  "gifs": [
+    {
+      "file": "mppi_sensitivity_completion_3d.gif",
+      "frames": 102,
+      "bytes": 5617566,
+      "duration_ms": 9000,
+      "sha256": "a7a9bda03c1df8b571334bc95bd541df970149950c044d7f3bc2bbc0b8ef507b"
+    },
+    {
+      "file": "mppi_sensitivity_completion_planar.gif",
+      "frames": 102,
+      "bytes": 2665229,
+      "duration_ms": 9000,
+      "sha256": "fe1e9b7a78cf024f7a007d868359ebbba1c2590d7f743689d043e2342404b3bf"
+    }
+  ],
+  "source_freeze": "ext_v5_report_media.json",
+  "scientific_tolerance": "exact row values and trajectory array digests; timing excluded",
+  "replay_count": 2,
+  "representative_only": true
+}

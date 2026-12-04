@@ -30,7 +30,7 @@ cd "$W/working"
 ./verify_preservation.sh
 ```
 
-The packaging process does not install dependencies or change the existing environment. `run_tests.sh` runs the full 66-test extension suite and the 40 original focused tests used to validate the research extension. The rest of the original tests remain included; they have not been rerun as part of packaging. Runtime caches and logs stay outside `v1/` and `extensions/`. Source the environment helper before running Python, and run from `$W/working`.
+The packaging process does not install dependencies or change the existing environment. `run_tests.sh` runs the full 70-test extension suite and the 40 original focused tests used to validate the research extension. The rest of the original tests remain included; they have not been rerun as part of packaging. Runtime caches and logs stay outside `v1/` and `extensions/`. Source the environment helper before running Python, and run from `$W/working`.
 
 `MANIFEST.sha256.json` records the shipped payload. Verification checks its file hashes and rejects additional source files. Runtime caches, new output directories and validation logs are intentionally outside that immutable payload. The bundled verifier operates on this combined distribution and does not access the old protected installation. Historical audits retain their original scope: 227 v1 files from pre-work, and 2,887 original-repository files from takeover to final.
 
@@ -88,4 +88,10 @@ The fixed-mu values are the declared sensitivity settings, not tuning or method 
 
 The assembled copy passes 66 extension tests and 40 original focused tests. Reanalysis of the bundled evidence reproduces all 45 matched-summary and 75 sensitivity rows exactly, and the completed extension source freeze matches. Validation records are in `provenance/packaging/validation.json`. An initial missing-pytest-cache setup error was corrected in the portable environment helper; both completed suites pass. The original installation remains untouched.
 
-The extension directory is named `extensions/` in this distribution. Historical runs and provenance retain the directory names recorded at execution time. The current layout freeze is `runs/freeze/ext_v4_extensions_layout.json`; historical experiment freezes are unchanged.
+The extension directory is named `extensions/` in this distribution. Historical runs and provenance retain the directory names recorded at execution time. The layout rename is frozen in `runs/freeze/ext_v4_extensions_layout.json`; report-media code and tests are frozen in `runs/freeze/ext_v5_report_media.json`. Historical experiment freezes are unchanged.
+
+## Detailed project report and verified animations
+
+See [PROJECT_REPORT.md](PROJECT_REPORT.md) for the complete date-free project report, including original methods, calibration, training provenance, fixed-friction ablation, sensitivity, matched falls, timing, limitations and reproducibility commands. The [animation selection](media/results/selection.json) documents six paired comparisons, each supplied in 3D and planar form. All 12 displayed case replays match their scientific source rows and 732 trajectory-array digests exactly. Current validation passes 70 extension and 40 original focused tests.
+
+The [mathematical foundations](PROJECT_REPORT.md#mathematical-foundations-and-notation), [B3/N3 explanation](PROJECT_REPORT.md#b3-and-n3-at-a-glance) and [glossary](PROJECT_REPORT.md#glossary-of-project-terms-and-symbols) give implementation-specific equations, assumptions, terms, symbols and units. The equation audit is reproducible with `working/audit_math_foundations.py`.

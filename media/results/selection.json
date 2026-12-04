@@ -1,0 +1,172 @@
+{
+  "interpretation": "Illustrations selected after observing outcomes; not a new evaluation cohort or unbiased frequency estimate.",
+  "playback": "1x simulation time; 80 ms display interval with both terminal instants retained; final image held 1 s",
+  "views": {
+    "three_d": "MuJoCo perspective rendering of the replayed physical state",
+    "planar": "orthographic x-y projection of the actual 3D slab box; true COM, tip and object-centre trail"
+  },
+  "groups": [
+    {
+      "name": "mppi_identical_timeout",
+      "title": "Adaptive and fixed 0.05: the same timeout",
+      "split": "eval_id",
+      "scene_seed": 3000,
+      "training_seed": null,
+      "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+      "ordered_outcomes": [
+        "timeout",
+        "timeout"
+      ],
+      "eligible_pairs": 40,
+      "cases": [
+        {
+          "run": "runs/main/mppi_adaptive",
+          "case_id": "main_N2_eval_id_3000_nominal",
+          "label": "MPPI adaptive N2",
+          "event": "timeout"
+        },
+        {
+          "run": "runs/main/mppi_fixed005",
+          "case_id": "main_N2_eval_id_3000_nominal",
+          "label": "MPPI fixed mu=0.05",
+          "event": "timeout"
+        }
+      ]
+    },
+    {
+      "name": "mppi_sensitivity_completion",
+      "title": "Declared friction sensitivity: timeout to success",
+      "split": "eval_id",
+      "scene_seed": 3000,
+      "training_seed": null,
+      "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+      "ordered_outcomes": [
+        "timeout",
+        "success"
+      ],
+      "eligible_pairs": 40,
+      "cases": [
+        {
+          "run": "runs/main/mppi_adaptive",
+          "case_id": "main_N2_eval_id_3000_nominal",
+          "label": "MPPI adaptive N2",
+          "event": "timeout"
+        },
+        {
+          "run": "runs/sweep/mppi_mu0p080",
+          "case_id": "main_N2_eval_id_3000_nominal",
+          "label": "MPPI fixed mu=0.08",
+          "event": "success"
+        }
+      ]
+    },
+    {
+      "name": "mppi_ood_fall",
+      "title": "OOD friction sensitivity: success and fall",
+      "split": "eval_ood",
+      "scene_seed": 4002,
+      "training_seed": null,
+      "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+      "ordered_outcomes": [
+        "success",
+        "fall"
+      ],
+      "eligible_pairs": 6,
+      "cases": [
+        {
+          "run": "runs/sweep/mppi_mu0p080",
+          "case_id": "main_N2_eval_ood_4002_nominal",
+          "label": "MPPI fixed mu=0.08",
+          "event": "success"
+        },
+        {
+          "run": "runs/sweep/mppi_mu0p200",
+          "case_id": "main_N2_eval_ood_4002_nominal",
+          "label": "MPPI fixed mu=0.20",
+          "event": "fall"
+        }
+      ]
+    },
+    {
+      "name": "ppo_introduced_id_fall",
+      "title": "Matched PPO: a fall introduced under N3",
+      "split": "eval_id",
+      "scene_seed": 3021,
+      "training_seed": 12102,
+      "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+      "ordered_outcomes": [
+        "success",
+        "fall"
+      ],
+      "eligible_pairs": 7,
+      "cases": [
+        {
+          "run": "runs/b3/ppo_B3",
+          "case_id": "trained_seed_12102_B3_eval_id_3021",
+          "label": "PPO B3 / policy 12102",
+          "event": "success"
+        },
+        {
+          "run": "runs/main/ppo_adaptive",
+          "case_id": "trained_seed_12102_N3_eval_id_3021",
+          "label": "PPO N3 / policy 12102",
+          "event": "fall"
+        }
+      ]
+    },
+    {
+      "name": "ppo_prevented_ood_fall",
+      "title": "Matched PPO: fall prevented, placement unfinished",
+      "split": "eval_ood",
+      "scene_seed": 4002,
+      "training_seed": 12100,
+      "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+      "ordered_outcomes": [
+        "fall",
+        "timeout"
+      ],
+      "eligible_pairs": 3,
+      "cases": [
+        {
+          "run": "runs/b3/ppo_B3",
+          "case_id": "trained_seed_12100_B3_eval_ood_4002",
+          "label": "PPO B3 / policy 12100",
+          "event": "fall"
+        },
+        {
+          "run": "runs/main/ppo_adaptive",
+          "case_id": "trained_seed_12100_N3_eval_ood_4002",
+          "label": "PPO N3 / policy 12100",
+          "event": "timeout"
+        }
+      ]
+    },
+    {
+      "name": "ppo_sensitivity_completion",
+      "title": "PPO friction sensitivity: timeout to success",
+      "split": "eval_id",
+      "scene_seed": 3001,
+      "training_seed": 12100,
+      "selection_rule": "smallest scene seed satisfying the stated split, policy and ordered outcome pair",
+      "ordered_outcomes": [
+        "timeout",
+        "success"
+      ],
+      "eligible_pairs": 21,
+      "cases": [
+        {
+          "run": "runs/main/ppo_adaptive",
+          "case_id": "trained_seed_12100_N3_eval_id_3001",
+          "label": "PPO adaptive / policy 12100",
+          "event": "timeout"
+        },
+        {
+          "run": "runs/sweep/ppo_mu0p080",
+          "case_id": "trained_seed_12100_N3_eval_id_3001",
+          "label": "PPO mu=0.08 / policy 12100",
+          "event": "success"
+        }
+      ]
+    }
+  ]
+}

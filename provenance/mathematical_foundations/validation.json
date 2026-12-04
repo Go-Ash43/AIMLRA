@@ -1,0 +1,70 @@
+{
+  "rotation_bound_branch_checks": 50,
+  "derived_geometry_thresholds": [
+    {
+      "mu": 0.05,
+      "derived_clearance_mm": 30.424138620246975,
+      "derived_overhang_mm": 29.57586137975302
+    },
+    {
+      "mu": 0.06,
+      "derived_clearance_mm": 27.772603166103597,
+      "derived_overhang_mm": 32.2273968338964
+    },
+    {
+      "mu": 0.08,
+      "derived_clearance_mm": 24.458183848424365,
+      "derived_overhang_mm": 35.54181615157563
+    },
+    {
+      "mu": 0.1,
+      "derived_clearance_mm": 22.46953225781683,
+      "derived_overhang_mm": 37.53046774218317
+    },
+    {
+      "mu": 0.2,
+      "derived_clearance_mm": 18.492229076601756,
+      "derived_overhang_mm": 41.50777092339825
+    }
+  ],
+  "mppi_weight_equation_verified": true,
+  "friction_fit_and_posterior_equations_verified": true,
+  "checkpoint_parameterization": [
+    {
+      "policy_seed": 12100,
+      "actor_class": "ActorCriticPolicy",
+      "squash_output": false,
+      "normalize_advantage": true,
+      "value_clipping": false,
+      "normalization_epsilon": 1e-08,
+      "normalized_observation_clip": 10.0,
+      "gaussian_log_density_verified": true,
+      "deterministic_clipped_mode_verified": true
+    },
+    {
+      "policy_seed": 12101,
+      "actor_class": "ActorCriticPolicy",
+      "squash_output": false,
+      "normalize_advantage": true,
+      "value_clipping": false,
+      "normalization_epsilon": 1e-08,
+      "normalized_observation_clip": 10.0,
+      "gaussian_log_density_verified": true,
+      "deterministic_clipped_mode_verified": true
+    },
+    {
+      "policy_seed": 12102,
+      "actor_class": "ActorCriticPolicy",
+      "squash_output": false,
+      "normalize_advantage": true,
+      "value_clipping": false,
+      "normalization_epsilon": 1e-08,
+      "normalized_observation_clip": 10.0,
+      "gaussian_log_density_verified": true,
+      "deterministic_clipped_mode_verified": true
+    }
+  ],
+  "source_parameters_changed": false,
+  "training_performed": false,
+  "note": "Synthetic arithmetic checks and checkpoint inspection; no new task episodes or independent performance trials."
+}

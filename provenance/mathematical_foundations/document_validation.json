@@ -1,0 +1,15 @@
+{
+  "report_words": 15639,
+  "glossary_entries": 222,
+  "display_math_blocks": 47,
+  "no_calendar_dates": true,
+  "markdown_links_checked": 57,
+  "all_links_resolve": true,
+  "latex_environments_balanced": true,
+  "source_freeze_unchanged": true,
+  "numeric_equation_audit_passed": true,
+  "existing_70_extension_and_40_focused_tests_unchanged": true,
+  "existing_gif_files": 12,
+  "no_retraining": true,
+  "original_simulation_code_unchanged": true
+}
